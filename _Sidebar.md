@@ -1,2 +1,5 @@
 * [Home](home)
-* [Quick start](overview)
+* [Quick start](Quick-start)
+* [Overview](Overview)
+* Use JATE
+ * here
