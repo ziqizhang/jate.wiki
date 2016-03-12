@@ -1,7 +1,7 @@
 Click a link below or on the sidebar:
 
 * [Home](home): this page
-* [Quick start](Quick-start)
+* [Quick start](Quick-start): walk through one or two examples to get your JATE up and running in a few minutes
 * [Overview](Overview)
 * [Using JATE](Using-JATE)
  * [Term candidate extraction](Term-candidate-extraction)
