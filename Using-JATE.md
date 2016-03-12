@@ -1,0 +1,1 @@
+Overview of how JATe can be configured differently for different use cases
