@@ -1,0 +1,1 @@
+Terminology used by JATE
