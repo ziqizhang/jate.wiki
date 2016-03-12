@@ -2,4 +2,5 @@
 * [Quick start](Quick-start)
 * [Overview](Overview)
 * Use JATE
- * here
+ * [Term candidate extraction](Term-candidate-extraction)
+ * [Term candidate scoring](Term-candidate-scoring)
