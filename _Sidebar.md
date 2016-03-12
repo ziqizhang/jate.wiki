@@ -1,1 +1,2 @@
-* [Overview](overview)
+* [Home](home)
+* [Quick start](overview)
