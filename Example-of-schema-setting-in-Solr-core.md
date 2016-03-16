@@ -212,6 +212,7 @@ term stemming/Lemmatisation:
 2. ```<filter class="org.apache.lucene.analysis.jate.EnglishLemmatisationFilterFactory" lemmaResourceDir="lemmatiser"/>```
 
 term ngram generator:
+
 1. ```<filter class="org.apache.lucene.analysis.jate.ComplexShingleFilterFactory" minTokens="2" maxTokens="6"
                         maxCharLength="40" minCharLength="2" removeLeadingStopWords="true"
                         removeTrailingStopWords="true" removeLeadingSymbolicTokens="true"
