@@ -197,3 +197,30 @@ So, each type of setting of term candidate extraction needs two fields. The foll
     </analyzer>
 </fieldType>
 ```
+
+### Options of analysis chain setting in schema
+
+tokenisation:
+
+1. ```<tokenizer class="solr.StandardTokenizerFactory" />```
+2. ```<filter class="org.apache.lucene.analysis.jate.OpenNLPPOSTaggerFactory"    
+           posTaggerClass="uk.ac.shef.dcs.jate.nlp.opennlp.POSTaggerOpenNLP" posTaggerModel="en-pos-maxent.bin"/>```
+
+term stemming/Lemmatisation:
+
+1. ```<filter class="solr.EnglishMinimalStemFilterFactory"/>```
+2. ```<filter class="org.apache.lucene.analysis.jate.EnglishLemmatisationFilterFactory" lemmaResourceDir="lemmatiser"/>```
+
+term ngram generator:
+1. ```<filter class="org.apache.lucene.analysis.jate.ComplexShingleFilterFactory" minTokens="2" maxTokens="6"
+                        maxCharLength="40" minCharLength="2" removeLeadingStopWords="true"
+                        removeTrailingStopWords="true" removeLeadingSymbolicTokens="true"
+                        removeTrailingSymbolicTokens="true"
+                        stripAnySymbolChars="false"
+                        stripLeadingSymbolChars="true" stripTrailingSymbolChars="true"
+                        stopWords="stopwords.txt" stopWordsIgnoreCase="true"
+                        outputUnigrams="true" outputUnigramsIfNoShingles="false" tokenSeparator=" "/>```
+2. ```<filter class="solr.ShingleFilterFactory" minShingleSize="2" maxShingleSize="6"
+	      outputUnigrams="true" outputUnigramsIfNoShingles="false"   
+              tokenSeparator=" "/>```
+
