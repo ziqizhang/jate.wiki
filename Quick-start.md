@@ -18,6 +18,9 @@ JATE2 requires to set up a Solr core's instance directory for indexing documents
 ## Step Five - Run App*.java with run-time parameters for specific ATE algorithm
 
 Next, you need to run any support ATE program for your corpus. For example, to analyse a given corpus with CValue algorithm, you can run the following program from the command line :
-```java -cp <PATH>/jate-2.0-alpha-SNAPSHOT-jar-with-dependencies.jar uk.ac.shef.dcs.jate.app.AppCValue <OPTIONS> <SOLR_HOME_PATH> <SOLR_CORE_NAME> <JATE_PROPERTY_FILE> ```
+ 
+```
+java -cp <PATH>/jate-2.0-alpha-SNAPSHOT-jar-with-dependencies.jar uk.ac.shef.dcs.jate.app.AppCValue <OPTIONS> <SOLR_HOME_PATH> <SOLR_CORE_NAME> <JATE_PROPERTY_FILE> 
+ ```
 
 \<TO BE CONTINUE\>
