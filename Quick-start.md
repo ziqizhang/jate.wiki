@@ -8,7 +8,7 @@ First, the prerequisite is to install Apache Solr. JATE2 is based on Apache Solr
 
 JATE2 is based on JDK 1.8. Please download & install JAVA [1.8 or later](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html).
 
-## Step Three- Get JATE2
+## Step Three - Get JATE2
 Next, you need to get latest release of JATE2 via [Nexus Repository](https://oss.sonatype.org/content/repositories/snapshots/uk/ac/shef/dcs/jate/) or [Git](https://github.com/ziqizhang/jate/releases).
 
 \<TO BE CONTINUE\>
