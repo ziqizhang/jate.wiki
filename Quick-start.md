@@ -45,8 +45,8 @@ The algorithms that can be run as standalone applications:
 Run-time parameters options for the standalone application:
 
 | options | Expected Type | description |  
-|---|---|---|
-| -corpusDir  | string  | The corpus directory that will be indexed, from where term candidate will be extracted, ranked and weighted. |
+|------|---|---|
+| -corpusDir | string  | The corpus directory that will be indexed, from where term candidate will be extracted, ranked and weighted. |
 | -prop  | string  | jate.properties file(path) for the configuration of Solr schema. |
 | -c  | boolean  | Expect 'true' or 'false'. This parameter specifies whether to collect term information for exporting, e.g., offsets in documents. Default is false. |
 | -r  | string | Reference corpus frequency file (path) is required by AppGlossEx, AppTermEx and AppWeirdness. |
