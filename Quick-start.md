@@ -15,7 +15,7 @@ Next, you need to download latest release of JATE2 via [Nexus Repository](https:
 
 JATE2 requires to set up a Solr core's instance directory for indexing documents and storing term statistics. JATE [testbed](https://github.com/ziqizhang/jate/tree/master/testdata/solr-testbed) contains two examples of Solr Core configuration for two different corpus.
 
-## Step 5 - Run App*.java with run-time parameters for specific ATE algorithm
+## Step 5 - Run JATE as a standalone application
 
 Next,to run any support ATE program for your corpus, just fire up the JATE standalone jar file from the command line:
 
