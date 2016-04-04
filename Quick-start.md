@@ -9,7 +9,7 @@ JATE2 is based on JDK 1.8. Please download & install JAVA [1.8 or later](http://
 First, the prerequisite is to install Apache Solr. JATE2 is based on Apache Solr 5.3.0. Please download & install [5.3 or later](http://www.apache.org/dyn/closer.lua/lucene/solr). This is optional if you don't need to run JATE2 within your external Solr server (in the scenario of Plugin mode).
 
 ## Step 3 - Get JATE2
-Next, you need to get latest release of JATE2 via [Nexus Repository](https://oss.sonatype.org/content/repositories/snapshots/uk/ac/shef/dcs/jate/) or [Git](https://github.com/ziqizhang/jate/releases).
+Next, you need to download latest release of JATE2 via [Nexus Repository](https://oss.sonatype.org) or [Git](https://github.com/ziqizhang/jate/releases).
 
 ## Step 4 - Set-up and configuration of Solr Core
 
@@ -17,10 +17,44 @@ JATE2 requires to set up a Solr core's instance directory for indexing documents
 
 ## Step 5 - Run App*.java with run-time parameters for specific ATE algorithm
 
-Next, you need to run any support ATE program for your corpus. For example, to analyse a given corpus with CValue algorithm, you can run the following program from the command line :
- 
+Next,to run any support ATE program for your corpus, just fire up the JATE standalone jar file from the command line:
+
 ```
-java -cp <PATH>/jate-2.0-alpha-SNAPSHOT-jar-with-dependencies.jar uk.ac.shef.dcs.jate.app.AppCValue <OPTIONS> <SOLR_HOME_PATH> <SOLR_CORE_NAME> <JATE_PROPERTY_FILE> 
+java -cp jate-2.0-alpha-SNAPSHOT-jar-with-dependencies.jar <APP_ALGORITHM> <OPTIONS> <SOLR_HOME_PATH> <SOLR_CORE_NAME>
+```
+For example, to analyse a given corpus with CValue algorithm and default Solr setting in sampe core of "ACLRDTEC", you can run the following program from the command line :
+```
+java -cp <PATH>/jate-2.0-alpha-SNAPSHOT-jar-with-dependencies.jar uk.ac.shef.dcs.jate.app.AppCValue -corpusDir <CORPUS_DIR> -o term.json <JATE_HOME>/testdata/solr-testbed ACLRDTEC
  ```
+
+The algorithms that can be run as standalone applications:
+
+| Algorithm |  APP_ALGORITHM |  
+|---|---|
+| TTF  | uk.ac.shef.dcs.jate.app.AppTTF  |
+| ATTF  | uk.ac.shef.dcs.jate.app.AppATTF.  |
+| TTF-IDF  | uk.ac.shef.dcs.jate.app.AppTFIDF  |
+| RIDF  | uk.ac.shef.dcs.jate.app.AppRIDF  |
+| CValue  | uk.ac.shef.dcs.jate.app.AppCValue  |
+| ChiSquare  |  uk.ac.shef.dcs.jate.app.AppChiSquare |
+| RAKE  | uk.ac.shef.dcs.jate.app.AppRAKE  |
+| Weirdness  | uk.ac.shef.dcs.jate.app.AppWeirdness |
+| GlossEx  | uk.ac.shef.dcs.jate.app.AppGlossEx  |
+| TermEx  | uk.ac.shef.dcs.jate.app.AppTermEx  |
+
+Run-time parameters options for the standalone application:
+
+| options | Expected Type | description |  
+|---|---|---|
+| -corpusDir  | string  | The corpus directory that will be indexed, from where term candidate will be extracted, ranked and weighted. |
+| -prop  | string  | jate.properties file(path) for the configuration of Solr schema. |
+| -c  | boolean  | Expect 'true' or 'false'. This parameter specifies whether to collect term information for exporting, e.g., offsets in documents. Default is false. |
+| -r  | string | Reference corpus frequency file (path) is required by AppGlossEx, AppTermEx and AppWeirdness. |
+| -cf.t  | number  | This is a post-filtering setting. Cutoff score threshold for selecting terms. If multiple -cf.* parameters are set the preference order will be cf.t, cf.k, cf.kp. |
+| -cf.k  |  number | This is a post-filtering setting. Cutoff top ranked K terms to be selected. If multiple -cf.* parameters are set the preference order will be cf.t, cf.k, cf.kp. |
+| -cf.kp  | number  | This is a post-filtering setting. Cutoff top ranked K% terms to be selected. If multiple -cf.* parameters are set the preference order will be cf.t, cf.k, cf.kp. |
+| -pf.mttf  | number | Pre-filter minimum total term frequency. |
+| -pf.mtcf  | number  | Pre-filter minimum context frequency of a term (used by co-occurrence based methods). |
+| -o  | string  | File (path) to save output. Only JSON output is supported now. |
 
 \<TO BE CONTINUE\>
