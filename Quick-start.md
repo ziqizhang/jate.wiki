@@ -22,7 +22,7 @@ Next,to run any support ATE program for your corpus, just fire up the JATE stand
 ```
 java -cp jate-2.0-alpha-SNAPSHOT-jar-with-dependencies.jar <APP_ALGORITHM> <OPTIONS> <SOLR_HOME_PATH> <SOLR_CORE_NAME>
 ```
-For example, to analyse a given corpus with CValue algorithm and default Solr setting in sampe core of "ACLRDTEC", you can run the following program from the command line :
+For example, to analyse a given corpus with CValue algorithm and default Solr setting in example core of "ACLRDTEC", you can run the following program from the command line :
 ```
 java -cp <PATH>/jate-2.0-alpha-SNAPSHOT-jar-with-dependencies.jar uk.ac.shef.dcs.jate.app.AppCValue -corpusDir <CORPUS_DIR> -o term.json <JATE_HOME>/testdata/solr-testbed ACLRDTEC
  ```
