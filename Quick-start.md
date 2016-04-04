@@ -30,7 +30,7 @@ For example, to analyse a given corpus with CValue algorithm and default Solr se
 java -cp <PATH>/jate-2.0-alpha-SNAPSHOT-jar-with-dependencies.jar uk.ac.shef.dcs.jate.app.AppCValue -corpusDir <CORPUS_DIR> -o cvalue-terms.json <JATE_HOME>/testdata/solr-testbed ACLRDTEC
  ```
 
-Then, to rank and output weighted terms with a different algorithm, you can simply change a different algorithm:
+Then, to rank and output weighted terms with a different algorithm (e.g., TF-IDF), you can simply change a different algorithm:
 
 ```
 java -cp <PATH>/jate-2.0-alpha-SNAPSHOT-jar-with-dependencies.jar uk.ac.shef.dcs.jate.app.AppTFIDF -o tfidf-terms.json <JATE_HOME>/testdata/solr-testbed ACLRDTEC
