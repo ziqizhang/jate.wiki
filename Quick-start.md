@@ -1,30 +1,33 @@
-JATE2 is designed to provide a modular, scalable, configurable and ready-to-use text analysis tool by the integration with Apache Solr. This page walks through several examples to get you started as quick as possible.
+JATE is a modular, scalable, configurable and ready-to-use term extraction tool and development framework. It integrates with Apache Solr, and provides a number general-purpose plugins for text mining. This page explains several examples to get you started as quick as possible.
 
 ## Step 1 - Install JDK 1.8 or later
 
-JATE2 is based on JDK 1.8. Please download & install JAVA [1.8 or later](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html).
+JATE is based on JDK 1.8. Please download & install JAVA [1.8 or later](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html).
 
 ## Step 2 - Install Apache Solr (Optional)
 
-First, the prerequisite is to install Apache Solr. JATE2 is based on Apache Solr 5.3.0. Please download & install [5.3 or later](http://www.apache.org/dyn/closer.lua/lucene/solr). This is optional if you don't need to run JATE2 within your external Solr server (in the scenario of Plugin mode).
+JATE is based on Apache Solr 5.3.0. Please download & install [5.3 or later](http://www.apache.org/dyn/closer.lua/lucene/solr). This is optional if you don't need to run JATE within your external Solr server (in the scenario of Plugin mode).
 
-## Step 3 - Get JATE2
-Next, you need to download latest release of JATE2 via [Nexus Repository](https://oss.sonatype.org) or [Git](https://github.com/ziqizhang/jate/releases).
+## Step 3 - Get JATE
+Next, you need to download latest release of JATE via [Nexus Repository](https://oss.sonatype.org) or [Git](https://github.com/ziqizhang/jate/releases).
 
 ## Step 4 - Set-up and configuration of Solr Core
 
-JATE2 requires to set up a Solr core's instance directory for indexing documents and storing term statistics. JATE [testbed](https://github.com/ziqizhang/jate/tree/master/testdata/solr-testbed) contains two examples of Solr Core configuration for two different corpus.
+JATE requires to set up a Solr core's instance directory for indexing documents and storing term statistics. JATE [testbed](https://github.com/ziqizhang/jate/tree/master/testdata/solr-testbed) contains two examples of Solr Core configuration for two different corpora.
 
-## Step 5 - Run JATE as a standalone application
+## Step 5 - Configure jate.properties in your class path (Optional)
 
-Next,to run any support ATE program for your corpus, just fire up the JATE standalone jar file from the command line:
+jate.properties defines a number of variables you may configure JATE to work with your Solr instance. However if you use the default Solr instance configuration, you should not need to change this file.
+
+## Step 6 - Run JATE as a standalone application
+
+Next,to run an ATE program for your corpus, just fire up the JATE standalone jar file from the command line:
 
 ```
 java -cp jate-2.0-alpha-SNAPSHOT-jar-with-dependencies.jar <APP_ALGORITHM> <OPTIONS> <SOLR_HOME_PATH> <SOLR_CORE_NAME>
 ```
-you can run JATE standalone application for a new corpus or an existing index. 
 
-For example, to analyse a given corpus with CValue algorithm and default Solr setting in example core of "ACLRDTEC", you can run the following program from the command line :
+For example, to analyse a given corpus with CValue algorithm and the default Solr setting using the example core of "ACLRDTEC", you can run the following program from the command line :
 
 ```
 java -cp <PATH>/jate-2.0-alpha-SNAPSHOT-jar-with-dependencies.jar uk.ac.shef.dcs.jate.app.AppCValue -corpusDir <CORPUS_DIR> -o cvalue-terms.json <JATE_HOME>/testdata/solr-testbed ACLRDTEC
