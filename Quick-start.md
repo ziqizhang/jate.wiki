@@ -19,9 +19,9 @@ JATE requires to set up a Solr core's instance directory for indexing documents 
 
 jate.properties defines a number of variables you may configure JATE to work with your Solr instance. However if you use the default Solr instance configuration, you should not need to change this file.
 
-## Step 6 - Run JATE as a standalone application
+## Step 6 - Run JATE as a standalone application (Embedded mode) 
 
-Next,to run an ATE program for your corpus, just fire up the JATE standalone jar file from the command line:
+Next,to run an ATE program for your corpus, you can just fire up the JATE standalone jar file from following the command line as below. Running JATE in embedded mode means that you don't have to install Apache Solr (i.e., skip *Step 2*).:
 
 ```
 java -cp jate-2.0-alpha-SNAPSHOT-jar-with-dependencies.jar <APP_ALGORITHM> <OPTIONS> <SOLR_HOME_PATH> <SOLR_CORE_NAME>
@@ -68,5 +68,8 @@ Run-time parameters options for the standalone application:
 | -pf.mttf  | number | Pre-filter minimum total term frequency. |
 | -pf.mtcf  | number  | Pre-filter minimum context frequency of a term (used by co-occurrence based methods). |
 | -o  | string  | File (path) to save output. Only JSON output is supported now. |
+
+------------------
+## Step 7 Run JATE as a Solr plugin (Plugin mode)
 
 \<TO BE CONTINUE\>
