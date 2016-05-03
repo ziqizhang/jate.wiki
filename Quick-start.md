@@ -84,6 +84,31 @@ Configure JATE jars path in your ```solrconfig.xml```. An example setting is as 
 
 ``` <lib dir="${solr.install.dir:../../..}/contrib/jate/lib" regex=".*\.jar" />```
 
+### Step 7.3 config term recognition request handler in Solr core
+
+Next, term recognition request handler needs be configured in your ```solrconfig.xml``` so that candidate terms (processed in document indexing time) can be scored, ranked, filtered and exported.
+
+In addition to run-time parameters options, two additional setting options can be configured for the request handler:
+
+| options | Expected Type | Is Required | description |  
+|------|---|---|---|
+| algorithm | string  | Y | The ATE algorithm that are used to weight candidate terms. |
+| extraction  | boolean | N | Set true or false to determine whether candidate terms can be extracted from current index. Default as false |
+
+
+An example setting is as follows:
+```
+ <requestHandler name="/termRecogniser" class="uk.ac.shef.dcs.jate.solr.TermRecognitionRequestHandler">
+    <lst name="defaults">
+     <str name="algorithm">CValue</str>
+     <bool name="extraction">false</bool>
+     <str name="-prop">../resource/jate.properties</str>
+     <int name="-cf.t">0</int>
+     <str name="-o">industry_terms.json</str>
+     </lst>
+ </requestHandler>
+```
+
 You may also refer to how to [add custom plugins in SolrCloud mode](https://cwiki.apache.org/confluence/display/solr/Adding+Custom+Plugins+in+SolrCloud+Mode).
 
 \<TO BE CONTINUE\>
