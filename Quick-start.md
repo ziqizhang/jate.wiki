@@ -1,27 +1,27 @@
-JATE is a modular, scalable, configurable and ready-to-use term extraction tool and development framework. It integrates with Apache Solr, and provides a number general-purpose plugins for text mining. This page explains several examples to get you started as quick as possible.
+JATE2.0 is a modular, scalable, configurable and ready-to-use term extraction tool and development framework. It integrates with Apache Solr, and provides a number general-purpose plugins for text mining. This page explains several examples to get you started as quick as possible.
 
 ## Step 1 - Install JDK 1.8 or later
 
-JATE is based on JDK 1.8. Please download & install JAVA [1.8 or later](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html).
+JATE2.0 is based on JDK 1.8. Please download & install JAVA [1.8 or later](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html).
 
 ## Step 2 - Install Apache Solr (Optional)
 
-JATE is based on Apache Solr 5.3.0. Please download & install [5.3 or later](http://www.apache.org/dyn/closer.lua/lucene/solr). This is optional if you don't need to run JATE within your external Solr server (in the scenario of Plugin mode).
+JATE2.0 is based on Apache Solr 5.3.0. Please download & install [5.3 or later](http://www.apache.org/dyn/closer.lua/lucene/solr). This is optional if you don't need to run JATE within your external Solr server (in the scenario of Plugin mode).
 
 ## Step 3 - Get JATE
-Next, you need to download latest release of JATE via [Nexus Repository](https://oss.sonatype.org) or [Git](https://github.com/ziqizhang/jate/releases).
+Next, you need to download latest release of JATE2.0 via [Nexus Repository](https://oss.sonatype.org) or [Git](https://github.com/ziqizhang/jate/releases).
 
 ## Step 4 - Set-up and configuration of Solr Core
 
-JATE requires to set up a Solr core's instance directory for indexing documents and storing term statistics. JATE [testbed](https://github.com/ziqizhang/jate/tree/master/testdata/solr-testbed) contains two examples of Solr Core configuration for two different corpora.
+JATE2.0 requires to set up a Solr core's instance directory for indexing documents and storing term statistics. JATE2.0 [testbed](https://github.com/ziqizhang/jate/tree/master/testdata/solr-testbed) contains two examples of Solr Core configuration for two different corpora.
 
 ## Step 5 - Configure jate.properties in your class path (Optional)
 
-jate.properties defines a number of variables you may configure JATE to work with your Solr instance. However if you use the default Solr instance configuration, you should not need to change this file.
+jate.properties defines a number of variables you may configure JATE2.0 to work with your Solr instance. However if you use the default Solr instance configuration, you should not need to change this file.
 
-## Step 6 - Run JATE as a standalone application (Embedded mode) 
+## Step 6 - Run JATE2.0 as a standalone application (Embedded mode) 
 
-Next,to run an ATE program for your corpus, you can just fire up the JATE standalone jar file from following the command line as below. Running JATE in embedded mode means that you don't have to install Apache Solr (i.e., skip *Step 2*).:
+Next,to run an ATE program for your corpus, you can just fire up the JATE standalone jar file from following the command line as below. Running JATE2.0 in embedded mode means that you don't have to install Apache Solr (i.e., skip *Step 2*).:
 
 ```
 java -cp jate-2.0-alpha-SNAPSHOT-jar-with-dependencies.jar <APP_ALGORITHM> <OPTIONS> <SOLR_HOME_PATH> <SOLR_CORE_NAME>
@@ -70,6 +70,20 @@ Run-time parameters options for the standalone application:
 | -o  | string  | File (path) to save output. Only JSON output is supported now. |
 
 ------------------
-## Step 7 Run JATE as a Solr plugin (Plugin mode)
+## Step 7 Run JATE2.0 as a Solr plugin (Plugin mode)
+
+You can also run JATE2.0 as [SolrPlugins](http://wiki.apache.org/solr/SolrPlugins) in your own Solr server. Recommended setting in an individual SolrCore is as follows:
+
+### Step 7.1 add JATE2.0 jars in Solr server
+
+Create a new folder 'jate' in a lib or contrib directory in the instanceDir of your SolrCore. Then, place JATE 2.0 jars (simply use the ```jate-2.0-**-dependencies.jar```) in the $SOLR_HOME/contrib/jate/lib folder.
+
+### Step 7.2 config JATE2.0 jars in Solr core
+
+Configure JATE jars path in your ```solrconfig.xml```. An example setting is as follows:
+
+``` <lib dir="${solr.install.dir:../../..}/contrib/jate/lib" regex=".*\.jar" />```
+
+You may also refer to how to [add custom plugins in SolrCloud mode](https://cwiki.apache.org/confluence/display/solr/Adding+Custom+Plugins+in+SolrCloud+Mode).
 
 \<TO BE CONTINUE\>
