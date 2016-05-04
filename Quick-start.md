@@ -98,7 +98,7 @@ In addition to run-time parameters options (listed above), two additional settin
 | options | Expected Type | Is Required | description |  
 |------|---|---|---|
 | algorithm | string  | Y | The ATE algorithm that are used to weight candidate terms. For accepted values, please refer to the algorithms listed above. |
-| extraction  | boolean | N | Set true or false to determine whether candidate terms will be (re)extracted from current index. Default as false. For example, you can set true to try out different term PoS sequence patterns or a pre-filtering setting. Note: be aware of use *RELOAD* for [Configuration_Changes_In_Solr] |
+| extraction  | boolean | N | Set true or false to determine whether candidate terms will be (re)extracted from current index. Default as false. Essentially, it is a **re-indexing** process. For example, you can set true to try out different term PoS sequence patterns or a pre-filtering setting. Note: be aware of use *RELOAD* for [Configuration_Changes_In_Solr] |
 
 An example setting is as follows:
 ```
@@ -166,7 +166,7 @@ An example settings as follows:
 ### Step 8.5 Upload documents (Optional)
 Now, you are able to upload documents with [Tika plugin]. Term candidates will be extracted and indexed at document index time.
 
-For example, you can use JATE2.0 to analyse your local archive by uploading documents with Solr [POST tool]
+For example, you can use JATE2.0 to analyse your local archive by directly uploading documents with Solr [POST tool]
 
 ```
 #!/bin/sh
