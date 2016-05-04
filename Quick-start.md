@@ -117,11 +117,11 @@ An example setting is as follows:
 
 To make sure JATE2.0 works with your indexing engine, you need to make sure that relevant solr fields are configured correctly. Two solr content analysis fields (ngram field and term candidate field) are the minimum requirements. Please refer to ```jate_text_2_ngrams``` and ```jate_text_2_terms``` in ```schema.xml``` of any two demo instance cores (```GENIA``` and ```ACLRDTEC``` in ```$JATE_HOME/testdata/solr-testbed/```) as the example of setting.
 
-To make the JATE2.0 work with [Tika plugin], you need to make sure:
+To enable JATE2.0 work with [Tika plugin], you need to make sure:
 1) ```fmap.content``` maps to ```text``` field;
 2) the ```text``` field copies to the two required solr fields (as minimum required setting);
 
-An example setting as follows:
+An example settings as follows:
 ```
 <!-- Solr Cell Update Request Handler in solrconfig.xml
 
