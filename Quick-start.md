@@ -107,7 +107,7 @@ An example setting is as follows:
      <str name="algorithm">CValue</str>
      <bool name="extraction">false</bool>
      <str name="-prop">../resource/jate.properties</str>
-     <int name="-cf.t">0</int>
+     <float name="-cf.t">0</float>
      <str name="-o">industry_terms.json</str>
      </lst>
  </requestHandler>
