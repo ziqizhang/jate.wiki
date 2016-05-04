@@ -93,12 +93,12 @@ You may also refer to how to [add custom plugins in SolrCloud mode](https://cwik
 
 Candidate extraction and term scoring are two separate process. The former is performed automatically at index-time and the latter need be triggered separately. In JATE2.0, the scoring can be triggered by a HTTP request. So, next, term recognition request handler needs be configured in your ```solrconfig.xml``` so that candidate terms (processed in document indexing time) can be scored, ranked, filtered and exported.
 
-In addition to run-time parameters options, two additional setting options can be configured for the request handler:
+In addition to run-time parameters options (listed above), two additional setting options can be configured for the request handler:
 
 | options | Expected Type | Is Required | description |  
 |------|---|---|---|
-| algorithm | string  | Y | The ATE algorithm that are used to weight candidate terms. |
-| extraction  | boolean | N | Set true or false to determine whether candidate terms can be extracted from current index. Default as false |
+| algorithm | string  | Y | The ATE algorithm that are used to weight candidate terms. For accepted values, please refer to the algorithms listed above. |
+| extraction  | boolean | N | Set true or false to determine whether candidate terms will be (re)extracted from current index. Default as false. For example, you can set true to try out different term PoS sequence patterns or a pre-filtering setting.|
 
 An example setting is as follows:
 ```
@@ -106,9 +106,9 @@ An example setting is as follows:
     <lst name="defaults">
      <str name="algorithm">CValue</str>
      <bool name="extraction">false</bool>
-     <str name="-prop">../resource/jate.properties</str>
+     <str name="-prop"><YOUR_PATH>/resource/jate.properties</str>
      <float name="-cf.t">0</float>
-     <str name="-o">industry_terms.json</str>
+     <str name="-o"><YOUR_PATH>/industry_terms.json</str>
      </lst>
  </requestHandler>
 ```
