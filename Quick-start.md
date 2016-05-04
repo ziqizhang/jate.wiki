@@ -12,7 +12,7 @@ JATE2.0 is based on Apache Solr 5.3.0. Please download & install [5.3 or later](
 Next, you need to download latest release of JATE2.0 via [Nexus Repository](https://oss.sonatype.org) or [Git](https://github.com/ziqizhang/jate/releases).
 
 ## Step 4 - Setup libraries
-JATE uses Maven to manage its libraries. The only one library that is not available in the Maven central repository is Dragontools. For this you need to run 'mvninstall' to install it properly.
+JATE uses Maven to manage its libraries. The only one library that is not available in the Maven central repository is Dragontools. For this, either manually configure it in your IDE, or run mvn install to install it in your local maven repository properly.
 
 ## Step 5 - Set-up and configuration of Solr Core
 
