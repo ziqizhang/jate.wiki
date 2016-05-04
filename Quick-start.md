@@ -164,7 +164,7 @@ An example settings as follows:
 ```
  
 ### Step 8.5 Upload documents (Optional)
-Now, you are able to upload documents with [Tika plugin]. Term candidates will be indexed at index time.
+Now, you are able to upload documents with [Tika plugin]. Term candidates will be extracted and indexed at document index time.
 
 For example, you can use JATE2.0 to analyse your local archive by uploading documents with Solr [POST tool]
 
