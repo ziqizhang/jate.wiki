@@ -16,3 +16,5 @@ Despite the large collection of text processing libraries already available with
 An example configuration of the analyzer used by JATE 2.0 is shown in the digram below.
 
 ![](https://github.com/ziqizhang/jate/blob/master/wiki/analyzer_example.png)
+
+**Scoring, ranking and filtering**: after the indexing process, candidate terms for the entire corpus are collected from the index and processed by the subsequent filtering components. Here different ATE algorithms can be configured to score and rank the candidates, and making the final selection. Users can configure to filter candidates that are too short/long (character length), very infrequent (minimum frequency), and select only top ranked terms. 
