@@ -98,7 +98,7 @@ In addition to run-time parameters options (listed above), two additional settin
 | options | Expected Type | Is Required | description |  
 |------|---|---|---|
 | algorithm | string  | Y | The ATE algorithm that are used to weight candidate terms. For accepted values, please refer to the algorithms listed above. |
-| extraction  | boolean | N | Set true or false to determine whether candidate terms will be (re)extracted from current index. Default as false. For example, you can set true to try out different term PoS sequence patterns or a pre-filtering setting.|
+| extraction  | boolean | N | Set true or false to determine whether candidate terms will be (re)extracted from current index. Default as false. For example, you can set true to try out different term PoS sequence patterns or a pre-filtering setting. Note: be aware of use *RELOAD* for [Configuration_Changes_In_Solr] |
 
 An example setting is as follows:
 ```
@@ -189,3 +189,4 @@ $ curl http://localhost:8983/solr/jateCore/termRecogniser
 <reference>
    [Tika plugin]: <https://cwiki.apache.org/confluence/display/solr/Uploading+Data+with+Solr+Cell+using+Apache+Tika>
    [POST tool]: <https://cwiki.apache.org/confluence/display/solr/Post+Tool>
+   [Configuration_Changes_In_Solr]: <https://wiki.apache.org/solr/CoreAdmin#Important_Note_About_Some_Configuration_Changes>
