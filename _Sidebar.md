@@ -1,6 +1,6 @@
 * [Home](home)
 * [Quick start](Quick-start)
-* [Overview (todo)](Overview)
+* [Overview](Overview)
 * [Using JATE (todo)](Using-JATE)
  * [Input](input)
  * [Term candidate extraction](Term-candidate-extraction)
