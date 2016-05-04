@@ -87,6 +87,8 @@ Configure JATE jars path in your ```solrconfig.xml```. An example setting is as 
 
 ``` <lib dir="${solr.install.dir:../../..}/contrib/jate/lib" regex=".*\.jar" />```
 
+You may also refer to how to [add custom plugins in SolrCloud mode](https://cwiki.apache.org/confluence/display/solr/Adding+Custom+Plugins+in+SolrCloud+Mode).
+
 ### Step 8.3 config term recognition request handler in Solr core
 
 Next, term recognition request handler needs be configured in your ```solrconfig.xml``` so that candidate terms (processed in document indexing time) can be scored, ranked, filtered and exported.
@@ -97,7 +99,6 @@ In addition to run-time parameters options, two additional setting options can b
 |------|---|---|---|
 | algorithm | string  | Y | The ATE algorithm that are used to weight candidate terms. |
 | extraction  | boolean | N | Set true or false to determine whether candidate terms can be extracted from current index. Default as false |
-
 
 An example setting is as follows:
 ```
@@ -112,6 +113,57 @@ An example setting is as follows:
  </requestHandler>
 ```
 
-You may also refer to how to [add custom plugins in SolrCloud mode](https://cwiki.apache.org/confluence/display/solr/Adding+Custom+Plugins+in+SolrCloud+Mode).
+### Step 8.4 configure jate solr fields in ```schema.xml```
 
+To make sure JATE2.0 works with your indexing engine, you need to make sure that relevant solr fields are configured correctly. Two solr content analysis fields (ngram field and term candidate field) are the minimum requirements. Please refer to ```jate_text_2_ngrams``` and ```jate_text_2_terms``` in ```schema.xml``` of any two demo instance cores (```GENIA``` and ```ACLRDTEC``` in ```$JATE_HOME/testdata/solr-testbed/```) as the example of setting.
+
+To make the JATE2.0 work with [Tika plugin], you need to make sure:
+1) ```fmap.content``` maps to ```text``` field;
+2) the ```text``` field copies to the two required solr fields (as minimum required setting);
+
+An example setting as follows:
+```
+<!-- Solr Cell Update Request Handler in solrconfig.xml
+
+       http://wiki.apache.org/solr/ExtractingRequestHandler 
+
+    -->
+<requestHandler name="/update/extract" 
+                  startup="lazy"
+                  class="solr.extraction.ExtractingRequestHandler" >
+   <lst name="defaults">
+     ...
+     <str name="fmap.content">text</str>
+     ... 
+   </lst>
+   ...
+</requestHandler>
+
+-----------schema.xml-----------
+...
+<types>
+  ...
+  <fieldType name="jate_text_2_ngrams" class="solr.TextField" positionIncrementGap="100"> ... </fieldType>
+  <fieldType name="jate_text_2_terms" class="solr.TextField" positionIncrementGap="100"> ... </fieldType>
+  ...
+</types>
+<fields>
+  ...
+  <field name="text" type="text_general" indexed="true" stored="true" multiValued="true"/>
+  ...
+  <!-- Field to index text with n-gram tokens-->
+  <field name="jate_ngraminfo" type="jate_text_2_ngrams" indexed="true" stored="false" multiValued="false"
+               termVectors="true" termPositions="true" termOffsets="true"
+               termPayloads="true"/>
+  <!-- Field to index text with candidate terms. --> 
+  <field name="jate_cterms" type="jate_text_2_terms" indexed="true" stored="false" multiValued="false"
+               termVectors="true"/>
+  <copyField source="text" dest="jate_cterms" />	
+  <copyField source="text" dest="jate_ngraminfo" />	
+</fields>
+```
+ 
 \<TO BE CONTINUE\>
+
+<reference>
+   [Tika plugin]: <https://cwiki.apache.org/confluence/display/solr/Uploading+Data+with+Solr+Cell+using+Apache+Tika>
