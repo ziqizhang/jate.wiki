@@ -91,7 +91,7 @@ You may also refer to how to [add custom plugins in SolrCloud mode](https://cwik
 
 ### Step 8.3 config term recognition request handler in Solr core
 
-Next, term recognition request handler needs be configured in your ```solrconfig.xml``` so that candidate terms (processed in document indexing time) can be scored, ranked, filtered and exported.
+Candidate extraction and term scoring are two separate process. The former is performed automatically at index-time and the latter need be triggered separately. In JATE2.0, the scoring can be triggered by a HTTP request. So, next, term recognition request handler needs be configured in your ```solrconfig.xml``` so that candidate terms (processed in document indexing time) can be scored, ranked, filtered and exported.
 
 In addition to run-time parameters options, two additional setting options can be configured for the request handler:
 
@@ -175,13 +175,13 @@ For example, you can use JATE2.0 to analyse your local archive by uploading docu
 
 Alternatively, you can alter ```algorithm``` to analyse your content with a different ATE algorithm.
 
-### Step 8.5 scoring, ranking, filtering and exporting by GET request
-Please note that in plugin mode, term scoring process is separated from candidate extraction and the scoring and filtering process can be triggered by sending a HTTP request to Solr.
+### Step 8.5 term scoring, ranking, filtering and exporting by a HTTP request
+Please note that in plugin mode, term scoring process is separated from candidate extraction (at index-time) and the scoring and filtering process can be triggered by sending a HTTP request to Solr.
 
-For example, with the setting above, sending a GET request will export final filtered terms into a json file for further analysis:
+For example, with the setting above, sending a GET request will export final ranked & filtered terms into a json file for further analysis:
 
 ```
-$curl http://localhost:8983/solr/jateCore/termRecogniser
+$ curl http://localhost:8983/solr/jateCore/termRecogniser
 ```
 
 \<TO BE CONTINUE\>
