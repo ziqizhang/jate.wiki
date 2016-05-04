@@ -178,10 +178,10 @@ Alternatively, you can alter ```algorithm``` to analyse your content with a diff
 ### Step 8.5 term scoring, ranking, filtering and exporting by a HTTP request
 Please note that in plugin mode, term scoring process is separated from candidate extraction (at index-time) and the scoring and filtering process can be triggered by sending a HTTP request to Solr.
 
-For example, with the setting above, sending a GET request will export final ranked & filtered terms into a json file for further analysis:
+For example, with the setting above, sending a POST request will export final ranked & filtered terms into a json file for further analysis:
 
 ```
-$ curl http://localhost:8983/solr/jateCore/termRecogniser
+$ curl -X POST http://localhost:8983/solr/jateCore/termRecogniser
 ```
 
 \<TO BE CONTINUE\>
