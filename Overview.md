@@ -2,4 +2,7 @@ JATE 2.0 builds on top of [Apache Solr](http://lucene.apache.org/solr/) (current
 
 The figure below shows the general architecture of JATE 2.0 and its workflow, which consists of four phases: (1) data pre- processing; (2) term candidate extraction and indexing; (3) candidate scoring and filtering and (4) final term indexing and export.
 
+![](https://github.com/ziqizhang/jate/blob/master/wiki/architecture.jpg)
+
+
 Data pre-processing (Section 3.1.) parses input docu- ments to raw text content and performs text normaliza- tion in order to reduce ‘noise’ in irregular data. The pre- processed text content then passes through the candidate extraction (Section 3.2.) component that extracts and nor- malizes term candidates from each document. Candidate extraction and data pre-processing are embedded as part of the Solr document indexing process, largely realized by Solr’s ‘analyzers’. An analyzer is composed of a series of processors (‘tokenizers’ and ‘filters’) to form a pipeline, or an analysis ‘chain’ that examines the text content from each document, generates a token stream and records sta- tistical information. Solr already implements a very large text processing library for this purpose. JATE 2.0 further extends these. Depending on individual needs, users may assemble customized analyzers for term candidate genera- tion. Defining analyzers is achieved by configuration in the Solr schema, such as that shown in Figure 2.
