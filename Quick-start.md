@@ -163,7 +163,29 @@ An example settings as follows:
 </fields>
 ```
  
+### Step 8.5 Upload documents (Optional)
+Now, you are able to upload documents with [Tika plugin]. Term candidates will be indexed at index time.
+
+For example, you can use JATE2.0 to analyse your local archive by uploading documents with Solr [POST tool]
+
+```
+#!/bin/sh
+<SOLR_HOME>/bin/post -c <CORE_NAME> -host <HOST_NAME> -p <PORT_NO> <CORPUS_DIR>
+```
+
+Alternatively, you can alter ```algorithm``` to analyse your content with a different ATE algorithm.
+
+### Step 8.5 scoring, ranking, filtering and exporting by GET request
+Please note that in plugin mode, term scoring process is separated from candidate extraction and the scoring and filtering process can be triggered by sending a HTTP request to Solr.
+
+For example, with the setting above, sending a GET request will export final filtered terms into a json file for further analysis:
+
+```
+$curl http://localhost:8983/solr/jateCore/termRecogniser
+```
+
 \<TO BE CONTINUE\>
 
 <reference>
    [Tika plugin]: <https://cwiki.apache.org/confluence/display/solr/Uploading+Data+with+Solr+Cell+using+Apache+Tika>
+   [POST tool]: <https://cwiki.apache.org/confluence/display/solr/Post+Tool>
