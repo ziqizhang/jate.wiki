@@ -8,5 +8,5 @@ This may happen if you choose to index filtered candidate terms with score as bo
 
 Example setting as follows:
 ```
-<field name="jate_domain_terms" type="string" indexed="true" stored="true" required="false" omitNorms="false" multiValued="true"/>
+<field name="jate_domain_terms" type="string" indexed="true" stored="true" required="false" **omitNorms="false"** multiValued="true"/>
 ```
