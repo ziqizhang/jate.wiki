@@ -16,11 +16,11 @@ JATE uses Maven to manage its libraries. The only one library that is not availa
 
 ## Step 5 - Set-up and configuration of Solr Core
 
-JATE2.0 requires to set up a Solr core's instance directory for indexing documents and storing term statistics. JATE2.0 [testbed](https://github.com/ziqizhang/jate/tree/master/testdata/solr-testbed) contains two examples of Solr Core configuration for two different corpora.
+JATE2.0 requires to set up a Solr core's instance directory for indexing documents and storing term statistics. JATE2.0 [testbed](https://github.com/ziqizhang/jate/tree/master/testdata/solr-testbed) contains two examples of Solr Core configuration for two different corpora. Note: document unique id field is mandatory and the name MUST be named 'id'. 
 
 ## Step 6 - Configure jate.properties in your class path (Optional)
 
-jate.properties defines a number of variables you may configure JATE2.0 to work with your Solr instance. However if you use the default Solr instance configuration, you should not need to change this file.
+jate.properties defines a number of properties you may need to configure JATE2.0 to work with your Solr instance. However if you use the default Solr instance configuration, you should not need to provide this file and this will automatically be loaded from class path.
 
 ## Step 7 - Run JATE2.0 as a standalone application (Embedded mode) 
 
@@ -99,16 +99,20 @@ In addition to run-time parameters options (listed above), two additional settin
 |------|---|---|---|
 | algorithm | string  | Y | The ATE algorithm that are used to weight candidate terms. For accepted values, please refer to the algorithms listed above. |
 | extraction  | boolean | N | Set true or false to determine whether candidate terms will be (re)extracted from current index. Default as false. Essentially, it is a **re-indexing** process. For example, you can set true to try out different term PoS sequence patterns or a pre-filtering setting. Note: be aware of use *RELOAD* for [Configuration_Changes_In_Solr] |
+| indexTerm | boolean  | N | Set true or false to determine whether filtered candidate terms will be indexed and stored (e.g., for supporting faceted navigation/search). This requires corresponding solr field to be configured in schema if set to true. The value is false by default. Indexing filtered terms with boosting is only available in plugin mode in current version. |
+| boosting | boolean | N | Set true or false to determine whether term score will be used as boosting value for indexing filtered terms. The value is false by false. You'll need to turn on 'omitNorms' in schema before you set the boosts. |
 
 An example setting is as follows:
 ```
  <requestHandler name="/termRecogniser" class="uk.ac.shef.dcs.jate.solr.TermRecognitionRequestHandler">
     <lst name="defaults">
-     <str name="algorithm">CValue</str>
-     <bool name="extraction">false</bool>
-     <str name="-prop"><YOUR_PATH>/resource/jate.properties</str>
-     <float name="-cf.t">0</float>
-     <str name="-o"><YOUR_PATH>/industry_terms.json</str>
+       <str name="algorithm">CValue</str>
+       <bool name="extraction">false</bool>
+       <bool name="indexTerm">true</bool>
+       <bool name="boosting">false</bool>
+       <str name="-prop"><YOUR_PATH>/resource/jate.properties</str>
+       <float name="-cf.t">0</float>
+       <str name="-o"><YOUR_PATH>/industry_terms.json</str>
      </lst>
  </requestHandler>
 ```
