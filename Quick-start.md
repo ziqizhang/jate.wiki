@@ -179,8 +179,8 @@ For example, you can use JATE2.0 to analyse your local archive by directly uploa
 
 Alternatively, you can alter ```algorithm``` to analyse your content with a different ATE algorithm.
 
-### Step 8.5 term scoring, ranking, filtering and exporting by a HTTP request
-Please note that in plugin mode, term scoring process is separated from candidate extraction (at index-time) and the scoring and filtering process can be triggered by sending a HTTP request to Solr.
+### Step 8.5 term scoring, ranking, filtering, indexing, storing and exporting triggered by a HTTP request
+Please note that in plugin mode, term scoring process is separated from candidate extraction (at index-time) and the scoring and filtering process can be triggered by sending a HTTP request to Solr. Candidate extraction can be enabled as an option (by setting 'extraction' to true in request handler config).
 
 For example, with the setting above, sending a POST request will export final ranked & filtered terms into a json file for further analysis:
 
