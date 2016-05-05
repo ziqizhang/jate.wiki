@@ -75,7 +75,7 @@ Run-time parameters options for the standalone application:
 ------------------
 ## Step 8 Run JATE2.0 as a Solr plugin (Plugin mode)
 
-You can also run JATE2.0 as [SolrPlugins](http://wiki.apache.org/solr/SolrPlugins) in your own Solr server. Recommended setting in an individual SolrCore is as follows:
+You can also run JATE2.0 as [SolrPlugins](http://wiki.apache.org/solr/SolrPlugins) in your own Solr server (only supported since Beta version). Recommended setting in an individual SolrCore is as follows:
 
 ### Step 8.1 add JATE2.0 jars in Solr server
 
