@@ -11,5 +11,5 @@
  * [Document format](Supporting-new-document-format)
  * [Term candidate extraction](Extending-term-candidate-extraction)
  * [Term candidate scoring](Extending-term-candidate-scoring)
-* [Examples and benchmarking (todo)](Examples-and-benchmarking)
+* [Examples and benchmarking](Examples-and-benchmarking)
 * [Troubleshooting](Troubleshooting)
