@@ -16,7 +16,7 @@ JATE2.0 can be used by domain experts/non-experts in industry as a useful tool f
 
 In this case, the user can collect, select and update product/cause related unstructured data from wide variety of data sources and prepared for deep analysis. For instance, data containing information pertaining to discussion of several types of rejection or failures are very useful for further analysis. 
 
-Term extraction can be seen as a precursor to **business intelligence** which can be enabled by analysing and linking domain relevant concepts to failures/causes from textual data. JATE2.0 can be leveraged to extract the important topics and concepts from the discussion about failures and products in the messages (e.g., Lotus notes), as a way of analyzing the causes. Identified terms/concepts can further be leveraged to support concept focused cause analysis, which can be achieved by **terminology driven** (with misspellings, synonyms and variation handled by the system) and faceted search and navigation.
+Term extraction can be seen as a precursor to **business intelligence** which can be enabled by analysing and linking domain relevant concepts to failures/causes from textual data. JATE2.0 can be leveraged to extract the important topics and concepts from the discussion about failures and products in the messages (e.g., Lotus notes), as a way of analyzing the causes. Identified terms/concepts can further be leveraged to support concept focused cause analysis, which can be achieved by **terminology driven** (with misspellings, synonyms and variation handled by the system) and **faceted search and navigation**.
 
 
 ## Use case 4: Use JATE.20 for enterprise terminology management
