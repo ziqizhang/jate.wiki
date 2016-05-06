@@ -27,7 +27,7 @@ As a result, the association-based analysis can be a useful text processing base
 2) facilitate the knowledge discovery process;
 3) can be applied to many other scenarios;
 
-## Use case 4: Use JATE.20 for enterprise terminology management
+## Use case 4: Use JATE2.0 for enterprise terminology management
  JATE2.0 can be used simply as a terminology extraction tool to generate your domain-specific terminologies. You can further maintain your corporate glossary list from your legacy corpus or existing content management system.
 
 ## Use case 5: Use JATE2.0 ATE algorithms as scoring metrics to boost query
