@@ -1,6 +1,6 @@
 ## Use case 1: Benchmarking ATE algorithms
 
-Precision (Top K precision), recall and [F1-measure](https://en.wikipedia.org/wiki/F1_score) are the commonly used metrics to evaluate ATE algorithms. Two test demo *uk.ac.shef.dcs.jate.app.AppATEGENIATest* and *uk.ac.shef.dcs.jate.app.AppATEACLRDTECTest* shows examples of various settings,parameters and run of >10 ATE algorithms for an existing corpus and how to benchmark your customised algorithm with a gold-standards.
+Precision (Top K precision), recall and [F1-measure](https://en.wikipedia.org/wiki/F1_score) are the commonly used metrics to evaluate ATE algorithms. Two test demo *uk.ac.shef.dcs.jate.app.AppATEGENIATest* and *uk.ac.shef.dcs.jate.app.AppATEACLRDTECTest* shows examples of various settings,parameters and run of >10 ATE algorithms for an existing corpus and how to benchmark your customised algorithm with a gold-standards. Details benchmarking for the various performance of JATE2.0 are shared and published in [LREC2016](http://lrec2016.lrec-conf.org/en/).
 
 ## Use case 2: Use JATE2.0 as Content Analysis Tool (CAT) for your legacy content management
 
