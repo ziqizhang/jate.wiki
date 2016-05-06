@@ -1,1 +1,1 @@
-Overview of how JATe can be configured differently for different use cases
+Overview of how JATE can be configured differently for different use cases
