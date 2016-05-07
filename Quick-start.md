@@ -91,9 +91,9 @@ You may also refer to how to [add custom plugins in SolrCloud mode](https://cwik
 
 ### Step 8.3 config term recognition request handler in Solr core
 
-Candidate extraction and term scoring are two separate process. The former is performed automatically at index-time and the latter need be triggered separately. In JATE2.0, the scoring can be triggered by a HTTP request. So, next, term recognition request handler needs be configured in your ```solrconfig.xml``` so that candidate terms (processed in document indexing time) can be scored, ranked, filtered and exported.
+Candidate extraction and term scoring are two separate processes. The former is performed automatically at index-time and the latter needs be triggered separately. In JATE2.0, the scoring can be triggered by a HTTP request. Next, term recognition request handler needs be configured in your ```solrconfig.xml``` so that candidate terms (processed in document indexing time) can be scored, ranked, filtered and exported.
 
-In addition to run-time parameters options (listed above), two additional setting options can be configured for the request handler:
+In addition to run-time parameter options (listed above), two additional parameters can be configured for the request handler:
 
 | options | Expected Type | Is Required | description |  
 |------|---|---|---|
