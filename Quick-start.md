@@ -171,7 +171,7 @@ For example, you can use JATE2.0 to analyse your local archive by directly uploa
 
 ```
 #!/bin/sh
-<SOLR_HOME>/bin/post -c <CORE_NAME> -host <HOST_NAME> -p <PORT_NO> <CORPUS_DIR>
+<SOLR_HOME>/bin/post -c <CORE_NAME> -host:<HOST_NAME> -p:<PORT_NO> <CORPUS_DIR>
 ```
 
 Alternatively, you can alter ```algorithm``` to analyse your content with a different ATE algorithm.
