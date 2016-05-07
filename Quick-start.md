@@ -83,7 +83,7 @@ Create a new folder 'jate' in a lib or contrib directory in the instanceDir of y
 
 ### Step 8.2 config JATE2.0 jars in Solr core
 
-Configure JATE jars path in your ```solrconfig.xml```. An example setting is as follows:
+Assuming you have created a Solr core called 'jate'. This should be a folder '$SOLR_HOME/solr/jate', and contain content similar to the two sample cores provided (e.g., [testbed](https://github.com/ziqizhang/jate/tree/master/testdata/solr-testbed)). Next configure JATE jars path in your '$SOLR_HOME/solr/jate/conf/solrconfig.xml'. An example setting is as follows:
 
 ``` <lib dir="${solr.install.dir:../../..}/contrib/jate/lib" regex=".*\.jar" />```
 
