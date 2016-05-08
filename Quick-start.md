@@ -100,7 +100,7 @@ In addition to run-time parameter options (listed above), two additional paramet
 | algorithm | string  | Y | The ATE algorithm that are used to weight candidate terms. For accepted values, please refer to the algorithms listed above. |
 | extraction  | boolean | N | Set true or false to determine whether candidate terms will be (re)extracted from current index. Default as false. Essentially, it is a **re-indexing** process. For example, you can set true to try out different term PoS sequence patterns or a pre-filtering setting. Note: be aware of use *RELOAD* for [Configuration_Changes_In_Solr] |
 | indexTerm | boolean  | N | Set true or false to determine whether filtered candidate terms will be indexed and stored (e.g., for supporting faceted navigation/search). This requires corresponding solr field to be configured in schema if set to true. The value is false by default. Indexing filtered terms with boosting is only available in plugin mode in current version. |
-| boosting | boolean | N | Set true or false to determine whether term score will be used as boosting value for indexing filtered terms. The value is false by false. You'll need to turn on 'omitNorms' (set to 'false') in schema before you set the boosts. Enabling boosting requires more memory. |
+| boosting | boolean | N | Set true or false to determine whether term score will be used as boosting value for indexing filtered terms. The value is false by false. You'll need to turn on 'omitNorms' (**set to 'false'**) in schema before you set the boosts. Enabling boosting requires more memory. |
 
 An example setting is as follows:
 ```
