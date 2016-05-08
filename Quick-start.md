@@ -91,16 +91,16 @@ You may also refer to how to [add custom plugins in SolrCloud mode](https://cwik
 
 ### Step 8.3 config term recognition request handler in Solr core
 
-Candidate extraction and term scoring are two separate processes. The former is performed automatically at index-time and the latter needs be triggered separately. In JATE2.0, the scoring can be triggered by a HTTP request. Next, term recognition request handler needs be configured in your ```solrconfig.xml``` so that candidate terms (processed in document indexing time) can be scored, ranked, filtered and exported.
+Candidate extraction and term scoring are two separate processes. The former is performed automatically at index-time and the latter needs be triggered separately. In JATE2.0, the scoring can be triggered by a HTTP request. Term recognition request handler needs be configured in your ```solrconfig.xml``` so that candidate terms (processed in document indexing time) can be scored, ranked, filtered and exported. The final selected terms are saved in a field that by default is called ```jate_domain_terms```, defined in your schema. This can be changed in ```jate.properties```.
 
-In addition to run-time parameter options (listed above), two additional parameters can be configured for the request handler:
+In addition to run-time parameter options (listed above), the following parameters can be configured for the request handler:
 
 | options | Expected Type | Is Required | description |  
 |------|---|---|---|
 | algorithm | string  | Y | The ATE algorithm that are used to weight candidate terms. For accepted values, please refer to the algorithms listed above. |
 | extraction  | boolean | N | Set true or false to determine whether candidate terms will be (re)extracted from current index. Default as false. Essentially, it is a **re-indexing** process. For example, you can set true to try out different term PoS sequence patterns or a pre-filtering setting. Note: be aware of use *RELOAD* for [Configuration_Changes_In_Solr] |
 | indexTerm | boolean  | N | Set true or false to determine whether filtered candidate terms will be indexed and stored (e.g., for supporting faceted navigation/search). This requires corresponding solr field to be configured in schema if set to true. The value is false by default. Indexing filtered terms with boosting is only available in plugin mode in current version. |
-| boosting | boolean | N | Set true or false to determine whether term score will be used as boosting value for indexing filtered terms. The value is false by false. You'll need to turn on 'omitNorms' (**set to 'false'**) in schema before you set the boosts. Enabling boosting requires more memory. |
+| boosting | boolean | N | Set true or false to determine whether term score will be used as boosting value for indexing filtered terms. The value is false by default. You'll need to turn on 'omitNorms' (**set to 'false'**) in the ```jate_domain_terms``` field of your schema before you set the boosts. Enabling boosting requires more memory. |
 
 An example setting is as follows:
 ```
@@ -121,7 +121,7 @@ An example setting is as follows:
 
 To make sure JATE2.0 works with your indexing engine, you need to make sure that relevant solr fields are configured correctly. Two solr content analysis fields (ngram field and term candidate field) are the minimum requirements. Please refer to ```jate_text_2_ngrams``` and ```jate_text_2_terms``` in ```schema.xml``` of any two demo instance cores (```GENIA``` and ```ACLRDTEC``` in ```$JATE_HOME/testdata/solr-testbed/```) as the example of setting.
 
-To enable JATE2.0 to work with [Tika plugin], you need to make sure that **(1)** your Tika ```requestHandler``` inside ```solrconfig.xml``` defines ```fmap.content``` to map to the ```text``` field defined in your schema.xml; **(2)** your ```schema.xml``` defines the ```text``` field to copy the two required fields by JATE2.0; **(3)** your ```text``` field must have set ```indexed="true" stored="true"```; **(4)** 
+To enable JATE2.0 to work with [Tika plugin], you need to make sure that **(1)** your Tika ```requestHandler``` inside ```solrconfig.xml``` defines ```fmap.content``` to map to the ```text``` field defined in your schema.xml; **(2)** your ```schema.xml``` defines the ```text``` field to copy the two required fields by JATE2.0; **(3)** your ```text``` field must have set ```indexed="true" stored="true"```; **(4)** in terms of boosting, your setting for the ```jate_domain_terms``` field in your schema is compatible with your setting for the ```requestHandler``` in your solrconfig.
 
 An example setting is shown below:
 ```
@@ -135,6 +135,7 @@ An example setting is shown below:
    <lst name="defaults">
      ...
      <str name="fmap.content">text</str>
+     <bool name="boosting">false</bool>
      ... 
    </lst>
    ...
@@ -159,6 +160,8 @@ An example setting is shown below:
   <!-- Field to index text with candidate terms. --> 
   <field name="jate_cterms" type="jate_text_2_terms" indexed="true" stored="false" multiValued="false"
                termVectors="true"/>
+  <field name="jate_domain_terms" type="string" indexed="true" stored="true" omitNorms="true" required="false" multiValued="true"/>
+  <field name="text" type="text_general" indexed="true" stored="true" multiValued="true"/>	
   <copyField source="text" dest="jate_cterms" />	
   <copyField source="text" dest="jate_ngraminfo" />	
 </fields>
