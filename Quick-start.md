@@ -121,7 +121,7 @@ An example setting is as follows:
 
 To make sure JATE2.0 works with your indexing engine, you need to make sure that relevant solr fields are configured correctly. Two solr content analysis fields (ngram field and term candidate field) are the minimum requirements. Please refer to ```jate_text_2_ngrams``` and ```jate_text_2_terms``` in ```schema.xml``` of any two demo instance cores (```GENIA``` and ```ACLRDTEC``` in ```$JATE_HOME/testdata/solr-testbed/```) as the example of setting.
 
-To enable JATE2.0 to work with [Tika plugin], you need to make sure that (1) your Tika ```requestHandler``` inside ```solrconfig.xml``` defines ```fmap.content``` to map to the ```text``` field; (2) your ```schema.xml``` defines the ```text``` field to copy the two required fields by JATE2.0;
+To enable JATE2.0 to work with [Tika plugin], you need to make sure that **(1)** your Tika ```requestHandler``` inside ```solrconfig.xml``` defines ```fmap.content``` to map to the ```text``` field defined in your schema.xml; **(2)** your ```schema.xml``` defines the ```text``` field to copy the two required fields by JATE2.0; **(3)** your ```text``` field must have set ```indexed="true" stored="true"```; **(4)** 
 
 An example setting is shown below:
 ```
@@ -185,7 +185,7 @@ For example, with the setting above, sending a POST request will export final ra
 $ curl -X POST http://localhost:8983/solr/jateCore/termRecogniser
 ```
 
-\<TO BE CONTINUE\>
+\<TO BE CONTINUED\>
 
 <reference>
    [Tika plugin]: <https://cwiki.apache.org/confluence/display/solr/Uploading+Data+with+Solr+Cell+using+Apache+Tika>
