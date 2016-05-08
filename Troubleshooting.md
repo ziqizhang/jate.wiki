@@ -10,3 +10,18 @@ Example setting as follows:
 ```
 <field name="jate_domain_terms" type="string" indexed="true" stored="true" required="false" omitNorms="false" multiValued="true"/>
 ```
+
+### 'org.apache.solr.common.SolrException: Error while creating field ...' when posting HTTP request for term ranking and indexing 
+
+You may encounter with the following error:
+```
+Error while creating field 'jate_cterms{type=jate_text_2_terms,properties=indexed,tokenized,termVectors}' from value 'null'</str><str name="trace">org.apache.solr.common.SolrException: Error while creating field 'jate_cterms{type=jate_text_2_terms,properties=indexed,tokenized,termVectors}' from value 'null'
+    at org.apache.solr.schema.FieldType.createField(FieldType.java:263)
+    at org.apache.solr.schema.SchemaField.createField(SchemaField.java:114)
+    at uk.ac.shef.dcs.jate.util.SolrUtil.copyFields(SolrUtil.java:50)
+    at uk.ac.shef.dcs.jate.solr.CompositeTermRecognitionProcessor.candidateExtraction(CompositeTermRecognitionProcessor.java:43)
+    at uk.ac.shef.dcs.jate.solr.TermRecognitionRequestHandler.handleRequestBody(TermRecognitionRequestHandler.java:230)
+...
+```
+
+Please check your 'text' field. It usually happens when 'stored' is set to 'false'. This will cause no content will be further copied and processed.
