@@ -140,7 +140,9 @@ An example setting is shown below:
    </lst>
    ...
 </requestHandler>
+```
 
+```
 ----------- schema.xml-----------
 ...
 <types>
@@ -150,6 +152,7 @@ An example setting is shown below:
   ...
 </types>
 <fields>
+  <field name="_version_" type="long" indexed="false" stored="true" multiValued="false" docValues="true"/>
   ...
   <field name="text" type="text_general" indexed="true" stored="true" multiValued="true"/>
   ...
@@ -166,7 +169,8 @@ An example setting is shown below:
   <copyField source="text" dest="jate_ngraminfo" />	
 </fields>
 ```
- 
+
+Note: *_version_ field is required. You have to make it docValued instead of indexed in plugin mode if candidate terms will be indexed and used for faceted search.* Using docValue instead of indexed would be a better solution in the situation that we need a rapidly changing index. Please refer to [Updating Parts of Documents] for more details.
 ### Step 8.5 Upload documents (Optional)
 Now, you are able to upload documents with [Tika plugin]. Term candidates will be extracted and indexed at document index time.
 
@@ -193,4 +197,6 @@ $ curl -X POST http://localhost:8983/solr/jateCore/termRecogniser
 <reference>
    [Tika plugin]: <https://cwiki.apache.org/confluence/display/solr/Uploading+Data+with+Solr+Cell+using+Apache+Tika>
    [POST tool]: <https://cwiki.apache.org/confluence/display/solr/Post+Tool>
-   [Configuration_Changes_In_Solr]: <https://wiki.apache.org/solr/CoreAdmin#Important_Note_About_Some_Configuration_Changes>
+   [Configuration_Changes_In_Solr]: 
+<https://wiki.apache.org/solr/CoreAdmin#Important_Note_About_Some_Configuration_Changes>
+   [Updating Parts of Documents]: <https://cwiki.apache.org/confluence/display/solr/Updating+Parts+of+Documents>
