@@ -191,8 +191,6 @@ For example, with the setting above, sending a POST request will export final ra
 $ curl -X POST http://localhost:8983/solr/jateCore/termRecogniser
 ```
 
-\<TO BE CONTINUED\>
-
 <reference>
    [Tika plugin]: <https://cwiki.apache.org/confluence/display/solr/Uploading+Data+with+Solr+Cell+using+Apache+Tika>
    [POST tool]: <https://cwiki.apache.org/confluence/display/solr/Post+Tool>
