@@ -216,4 +216,4 @@ Please refer to more details in [jateSolrPluginDemo].
    [Configuration_Changes_In_Solr]: 
 <https://wiki.apache.org/solr/CoreAdmin#Important_Note_About_Some_Configuration_Changes>
    [Updating Parts of Documents]: <https://cwiki.apache.org/confluence/display/solr/Updating+Parts+of+Documents>
-   [jateSolrPluginDemo]: <https://github.com/jerrygaoLondon/jateSolrPluginDemo>
+   [jateSolrPluginDemo]: <http://jerrygaolondon.github.io/jateSolrPluginDemo>
