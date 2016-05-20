@@ -203,7 +203,7 @@ http://oakanalysis.shef.ac.uk:8090/JATE2-Web-Demo
 
 ### Demo setting of Apache Solr
 
-You may looking into JATE2.0 setting in Apache Solr server, e.g., by 'Schema Browser'. You can also try out how content will be extracted into candidate terms with 'jate_cterms' by 'Analysis' tool.
+You may look into JATE2.0 setting in Apache Solr server, e.g., by 'Schema Browser'. You can also try out how content will be extracted into candidate terms with 'jate_cterms' by 'Analysis' tool.
 ```
 http://oakanalysis.shef.ac.uk:8983/solr/#/jateCore
 ```
