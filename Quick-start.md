@@ -9,7 +9,7 @@ JATE2.0 is based on JDK 1.8. Please download & install JAVA [1.8 or later](http:
 JATE2.0 is based on Apache Solr 5.3.0. Please download & install [5.3 or later](http://www.apache.org/dyn/closer.lua/lucene/solr). This is optional if you don't need to run JATE within your external Solr server (in the scenario of Plugin mode).
 
 ## Step 3 - Get JATE
-Next, you need to download latest release of JATE2.0 via [Nexus Repository](https://oss.sonatype.org) or [Git](https://github.com/ziqizhang/jate/releases).
+Next, you need to download latest release of JATE2.0 via [Nexus Repository](https://oss.sonatype.org/content/groups/public/uk/ac/shef/dcs/jate/) or [Git](https://github.com/ziqizhang/jate/releases).
 
 ## Step 4 - Setup libraries (Optional)
 JATE uses Maven to manage its libraries. If you are using JATE as a library in your project, the only one library that is not available in the Maven central repository is Dragontools. For this, either manually configure it in your IDE, or run mvn install to install it in your local maven repository properly.
