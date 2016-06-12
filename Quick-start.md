@@ -1,4 +1,6 @@
-JATE2.0 is a modular, scalable, configurable and ready-to-use term extraction tool and development framework. It integrates with Apache Solr, and provides a number general-purpose plugins for text mining. This page explains several examples to get you started as quick as possible. Two youtube videos ([Embedded Mode Demo](https://www.youtube.com/watch?v=MIKG2x7jZSs) and [Plugin Mode Demo](https://youtu.be/534GE57FpC8)) are also available to help you quickly go through the quick start.
+JATE2.0 is a modular, scalable, configurable and ready-to-use term extraction tool and development framework. It integrates with Apache Solr, and provides a number general-purpose plugins for text mining. Currently, JATE2.0 don't support multiple languages directly, but instead it provides a framework so that various language specific plugins can be developed and configured for different languages and circumstances.
+
+This page explains several examples to get you started as quick as possible. Two youtube videos ([Embedded Mode Demo](https://www.youtube.com/watch?v=MIKG2x7jZSs) and [Plugin Mode Demo](https://youtu.be/534GE57FpC8)) are also available to help you quickly go through the quick start.
 
 ## Step 1 - Install JDK 1.8 or later
 
