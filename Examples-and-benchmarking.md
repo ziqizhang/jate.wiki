@@ -48,10 +48,23 @@ Advantages:
 
 
 ## Use case 7: Use JATE2.0 for knowledge engineering
-JATE2.0 can be used as concept extraction tool to support the creation of a domain ontology or a terminology base. Users can take domain-specific corpus as input and use JATE2.0 to generate normalised terms/concepts as a starting points for further ontology engineering. Future version will support to import output to Protege or work as a plugin to Protege.
+JATE2.0 can be used as concept extraction tool to support the creation of a domain ontology or a terminology base. Users can take domain-specific corpus as input and use JATE2.0 to generate normalised terms/concepts as a starting points for further ontology engineering. For example, Jiang et al. (2006), Nenadić et al.(2003) and Saha et al. (2009) apply ATR to extract domain-specific terms and use them as lookup-lists or gazetteers in the context of a classification task (classifying mentions of entities in the corpus). Future version will support to import output to Protege or work as a plugin to Protege. 
+
+
+
+
+
+
 
 
 <Reference:>
 [Index-time boosts]: <https://wiki.apache.org/solr/SolrRelevancyFAQ>
 [Automatic Terminology Extraction]: <https://en.wikipedia.org/wiki/Terminology_extraction>
+
+Jiang, W., Guan, Y., Wang, X. (2006). Improving feature extraction in named entity recognition based on maximum entropy model. In Proceedings of the 5th International conference on machine learning and cybernetics.
+
+Nenadić, G., Rice, S., Spasić, I., Ananiadou, S., Stapley, B. (2003). Selecting text features for gene name classification: from documents to terms. In Proceedings of ACL workshop on NLP in biomedicine, 13, pp. 121-128.
+
+Saha, S., Sarkar, S. & Mitra, P. (2009). Feature selection techniques for maximum entropy based biomedical named entity recognition, Journal of biomedical informatics, 42(5), pp.905-911
+
 \<TO BE CONTINUED\>
