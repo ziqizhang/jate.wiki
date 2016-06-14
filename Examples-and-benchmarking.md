@@ -48,7 +48,7 @@ Advantages:
 
 
 ## Use case 7: Use JATE2.0 for knowledge engineering
-JATE2.0 can be used as concept extraction tool to support the creation of a domain ontology or a terminology base. Users can take domain-specific corpus as input and use JATE2.0 to generate normalised terms/concepts as a starting points for further ontology engineering. For example, Jiang et al. (2006), Nenadić et al.(2003) and Saha et al. (2009) apply ATR to extract domain-specific terms and use them as lookup-lists or gazetteers in the context of a classification task (classifying mentions of entities in the corpus). Future version will support to import output to Protege or work as a plugin to Protege. 
+JATE2.0 can be used as concept extraction tool to support the creation of a domain ontology or a terminology base. Users can take domain-specific corpus as input and use JATE2.0 to generate normalised terms/concepts as a starting points for further ontology engineering. For example, Jiang et al. (2006), Nenadić et al.(2003) and Saha et al. (2009) apply ATR to extract domain-specific terms and use them as lookup-lists or gazetteers in the context of a classification task (classifying mentions of entities in the corpus). In order to reduce noise, JATE2.0 can help to apply ATR algorithms to compute a domain-specificity score for each term candidate, and use the scores to produce a ranked list of terms. Future version will support to import output to Protege or work as a plugin to Protege. 
 
 
 
