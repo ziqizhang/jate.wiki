@@ -16,6 +16,16 @@ Next, you need to download latest release of JATE2.0 via [Nexus Repository](http
 ## Step 4 - Setup libraries (Optional)
 JATE uses Maven to manage its libraries. If you are using JATE as a library in your project, the only one library that is not available in the Maven central repository is Dragontools. For this, either manually configure it in your IDE, or run mvn install to install it in your local maven repository properly.
 
+Maven setup of JATE2.0 is as following, if you are using JATE as a library:
+
+```
+<dependency>
+    <groupId>uk.ac.shef.dcs</groupId>
+    <artifactId>jate</artifactId>
+    <version>2.0-beta.1</version>
+</dependency>
+```
+
 ## Step 5 - Set-up and configuration of Solr Core
 
 JATE2.0 requires to set up a Solr core's instance directory for indexing documents and storing term statistics. JATE2.0 [testbed](https://github.com/ziqizhang/jate/tree/master/testdata/solr-testbed) contains two examples of Solr Core configuration for two different corpora. Note: document unique id field is mandatory and the name MUST be named 'id'. 
