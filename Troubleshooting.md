@@ -28,3 +28,15 @@ Caused by: java.lang.NullPointerException
 ```
 
 Please check your 'text' field. It usually happens when 'stored' is set to 'false'. This will cause no content will be further copied and processed.
+
+### "uk.ac.shef.dcs.jate.JATEException: Cannot find expected field: jate_ngraminfo"
+
+First, make sure you have expected field configured in your schema as well as corresponding configures in ```jate.properties```. JATE2.0 needs the additional ngram field to retrieve frequency (i.e., TF, idf) information for various ATE algorithms. This field must be indexed and stored in index-time. For plugin mode, you need to check whether you have auto copy fields correctly configured so that your ```text``` field can be automatically copied into candidate term field (default as ```jate_cterms```) and term ngram field (default as ```jate_ngraminfo```).
+
+Another common cause of this problem is that the input format is not correct/supported by JATE2.0. If you are using out-of-box embedded version of JATE2.0, the app will parse the input file as a plain text. For other format(e.g., json), current version of app won't be able to convert your text correctly. If you are using Solr plugin mode, document can be handled and indexed by Solr. For all the supported formats and how to index, please check Solr documentation "[Uploading Data with Index Handlers](https://cwiki.apache.org/confluence/display/solr/Uploading+Data+with+Index+Handlers)".
+
+To handle your own data with embedded mode, need to follow the practice in our unit test (e.g., ACLRDTECTest.java): 1) first, load all the raw files and convert them into JATEDocument. 2) make sure required files (typically "text") can be indexed and stored correctly (see ```addNewDoc``` in ```JATEUtil.java```).
+
+
+It is highly recommended to check your indexes with tools like luke([latest release](https://github.com/DmitryKey/luke/releases/tag/luke-5.3.0)). Alternatively, if you are on plugin mode, you use the Solr administration user interface to check your indexed data. For example, you can use Schema Browser to review schema data in a browser window. This will help you check consistency between actual indexes and configurations as well as easy investigation of possible problem.
+
