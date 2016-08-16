@@ -6,11 +6,11 @@ JATE2.0 properties serves as an integration configuration file to enable JATE2.0
 
 Solr schema.xml file is main file to configure your custom text processing pipeline. Basically, two pipelines (i.e., Solr fieldType) are needed for JATE2.0 to process your documents and generate data into two fields including **n-gram** fields (see example setting for ```jate_text_2_ngrams```) and **candidate terms** fields (see example setting for ```jate_text_2_terms```). N-gram processing pipeline serves to store exhaustive possibilities of terms collocations and corresponding frequency info, which will be retrieved by JATE2.0 to calculate and rank candidate terms stored in **candidate terms** field.
 
-To feed into ATE algorithm, text should be processed by various NLP components. A generic pipeline is consist of tokenisation, sentence splitting, normalistaion, stemming, term candidate generation and stop words filtering. The order and performance of NLP components affects the accuracy of final result significantly.
+To feed into ATE algorithm, text should be processed by various NLP components. A generic pipeline is consist of tokenisation, sentence splitting, normalistaion, stemming, term candidate generation and stop words filtering. The order and performance of NLP components affect the accuracy of final result significantly.
 
 ### Normalisation
 
-Noisy in text and variations of term surface forms are two major challenges for ATE. Normalisation processing can convert different forms of textual representation to a normalised form and reduce the vocabulary size. For example, U.S.A can be normalised into 'USA'. St. Louis can be converted to 'Saint Louis'. There are normally two methods for text normalisation.
+Noisy in text and variations of term surface forms are two of major challenges for ATE. Normalisation processing can convert different forms of textual representation to a normalised form and reduce the vocabulary size. For example, U.S.A can be normalised into 'USA'. St. Louis can be converted to 'Saint Louis'. There are normally two methods for text normalisation.
 
 1. Rule-based (regex filter, lower case)
 2. Dictionary-based (e.g., synonyms normalisation: car -> "automobile, vehicle")
