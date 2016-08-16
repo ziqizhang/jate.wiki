@@ -10,7 +10,7 @@ To feed into ATE algorithm, text should be processed by various NLP components. 
 
 ### Normalisation
 
-Noisy in text and variations are two major challenges for ATE. Normalisation processing can convert different forms of textual representation to a normalised form and reduce the vocabulary size. For example, U.S.A can be normalised into 'USA'. St. Louis can be converted to 'Saint Louis'. There are normally two methods for text normalisation.
+Noisy in text and variations of term surface forms are two major challenges for ATE. Normalisation processing can convert different forms of textual representation to a normalised form and reduce the vocabulary size. For example, U.S.A can be normalised into 'USA'. St. Louis can be converted to 'Saint Louis'. There are normally two methods for text normalisation.
 
 1. Rule-based (regex filter, lower case)
 2. Dictionary-based (e.g., synonyms normalisation: car -> "automobile, vehicle")
