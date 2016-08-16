@@ -20,4 +20,9 @@ Solr has many filters can be easily configured for the normalisation fitting for
 ### Stemming
 
 Stemming is also a kind of text normalisation which can reduce inflected or derived words into their root form, e.g., forgotte -> forget, ladies -> lady. The risk of using stemming is the loss of precise meaning of the words (e.g., lay -> lie). You can configure ```solr.EnglishMinimalStemFilterFactory``` or ```solr.PorterStemFilterFactory``` in your pipeline. We implemented a ```jate.EnglishLemmatisationFilterFactory``` based on Dragon Tool Kit English lemmatiser and our experiment indicates that the using proper lemmatisation can improve accuracy.
+
+### Stopword/controlled vocabulary filtering
+
+Stopwords filtering can help to reduce noisy and vocabulary size significantly. Stopwords filtering are usually performed after candidate term extraction in the pipeline. More complex filtering strategy can be applied to improve recall, e.g., strip trailing stop words, removing leading symbolic tokens, etc. Please see example setting in our ```jate.OpenNLPRegexChunkerFactory```.
+
 \<TO BE CONTINUED\>
