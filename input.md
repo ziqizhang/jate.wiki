@@ -19,7 +19,7 @@ Solr has many filters can be easily configured for the normalisation fitting for
 
 ### Stemming
 
-Stemming is also a kind of text normalisation which can reduce inflected or derived words into their root form, e.g., forgotte -> forget, ladies -> lady. The risk of using stemming is the loss of precise meaning of the words (e.g., lay -> lie). You can configure ```solr.EnglishMinimalStemFilterFactory``` or ```solr.PorterStemFilterFactory``` in your pipeline. We implemented a ```jate.EnglishLemmatisationFilterFactory``` based on Dragon Tool Kit English lemmatiser and our experiment indicates that the using proper lemmatisation can improve accuracy.
+Stemming is also a kind of text normalisation which can reduce inflected or derived words into their root form, e.g., forgotte -> forget, ladies -> lady. But, stemmers are mostly language-specific. Also, the risk of using stemming is the loss of precise meaning of the words (e.g., lay -> lie). You can configure ```solr.EnglishMinimalStemFilterFactory``` or ```solr.PorterStemFilterFactory``` in your pipeline. We implemented a ```jate.EnglishLemmatisationFilterFactory``` based on Dragon Tool Kit English lemmatiser and our experiment indicates that the using proper lemmatisation can improve accuracy.
 
 ### Stopword/controlled vocabulary filtering
 
