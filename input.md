@@ -23,6 +23,6 @@ Stemming is also a kind of text normalisation which can reduce inflected or deri
 
 ### Stopword/controlled vocabulary filtering
 
-Stopwords filtering can help to reduce noisy and vocabulary size significantly. Stopwords filtering are usually performed after candidate term extraction in the pipeline. More complex filtering strategy can be applied to improve recall, e.g., strip trailing stop words, removing leading symbolic tokens, etc. Please see example setting in our ```jate.OpenNLPRegexChunkerFactory```.
+Stopwords filtering can help to remove non-informative words and reduce vocabulary size significantly (refer to [Zipf's law](https://en.wikipedia.org/wiki/Zipf%27s_law)). Stopwords filtering are usually performed after candidate term extraction in the pipeline. More complex filtering strategy can be applied to improve recall, e.g., strip trailing stop words, removing leading symbolic tokens, etc. Please see example setting in our ```jate.OpenNLPRegexChunkerFactory```.
 
 \<TO BE CONTINUED\>
