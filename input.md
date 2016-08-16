@@ -2,4 +2,19 @@
 
 JATE2.0 properties serves as an integration configuration file to enable JATE2.0 work with Apache Solr.
 
+## Solr schema.xml
+
+Solr schema.xml file is main file to configure your custom text processing pipeline. Basically, two pipelines (i.e., Solr fieldType) are needed for JATE2.0 to process your documents and generate data into two fields including **n-gram** fields (see example setting for ```jate_text_2_ngrams```) and **candidate terms** fields (see example setting for ```jate_text_2_terms```). N-gram processing pipeline serves to store exhaustive possibilities of terms collocations and corresponding frequency info, which will be retrieved by JATE2.0 to calculate and rank candidate terms stored in **candidate terms** field.
+
+To feed into ATE algorithm, text should be processed by various NLP components. A generic pipeline is consist of tokenisation, sentence splitting, normalistaion, stemming, term candidate generation and stop words filtering. The order and performance of NLP components affects the accuracy of final result significantly.
+
+### Normalisation
+
+Normalisation processing can convert different forms of textual representation to a normalised form and reduce the vocabulary size. For example, U.S.A can be normalised into 'USA'. St. Louis can be converted to 'Saint Louis'. There are normally two methods for text normalisation.
+
+1. Rule-based
+2. Dictionary-based
+
+Solr has many filters can be easily configured for the normalisation fitting for both of two methods. For example, ```charFilter``` can be configured with your domain or corpus specific regex rules to filter/normalise your text. Typically, we can use the ```PatternReplaceCharFilterFactory``` to cleanse html unicode characters (e.g., periods, hyphens) and entities in your html text. Additionally, you can also configure a ```MappingCharFilter``` to change one string to another. Typically, we can use ```solr.MappingCharFilterFactory``` to converts characters above ASCII. Pleas see more details in [Solr CharFilterFactories] (https://cwiki.apache.org/confluence/display/solr/CharFilterFactories).
+
 \<TO BE CONTINUED\>
