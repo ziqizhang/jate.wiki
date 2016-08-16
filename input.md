@@ -12,8 +12,8 @@ To feed into ATE algorithm, text should be processed by various NLP components. 
 
 Normalisation processing can convert different forms of textual representation to a normalised form and reduce the vocabulary size. For example, U.S.A can be normalised into 'USA'. St. Louis can be converted to 'Saint Louis'. There are normally two methods for text normalisation.
 
-1. Rule-based
-2. Dictionary-based
+1. Rule-based (regex filter, lower case)
+2. Dictionary-based (e.g., synonyms normalisation: car -> "automobile, vehicle")
 
 Solr has many filters can be easily configured for the normalisation fitting for both of two methods. For example, ```charFilter``` can be configured with your domain or corpus specific regex rules to filter/normalise your text. Typically, we can use the ```PatternReplaceCharFilterFactory``` to cleanse html unicode characters (e.g., periods, hyphens) and entities in your html text. Additionally, you can also configure a ```MappingCharFilter``` to change one string to another. Typically, we can use ```solr.MappingCharFilterFactory``` to converts characters above ASCII. Pleas see more details in [Solr CharFilterFactories] (https://cwiki.apache.org/confluence/display/solr/CharFilterFactories).
 
