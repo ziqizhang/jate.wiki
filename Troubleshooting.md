@@ -40,3 +40,6 @@ To handle your own data, you can follow the practice in our unit test (e.g., ACL
 
 It is highly recommended to check your indexes with tools like luke([latest release](https://github.com/DmitryKey/luke/releases/tag/luke-5.3.0)). Alternatively, if you are on plugin mode, you use the Solr administration user interface to check your indexed data. For example, you can use Schema Browser to review schema data in a browser window. This will help you check consistency between actual indexes and configurations as well as easy investigation of possible problem.
 
+### java.lang.UnsupportedClassVersionError: uk/ac/shef/dcs/jate/app/AppCValue : Unsupported major.minor versi                                          on ...
+
+Make sure you are using JDK1.8 or above if you find this error.
