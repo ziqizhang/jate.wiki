@@ -43,3 +43,20 @@ It is highly recommended to check your indexes with tools like luke([latest rele
 ### java.lang.UnsupportedClassVersionError: uk/ac/shef/dcs/jate/app/AppCValue : Unsupported major.minor versi                                          on ...
 
 Make sure you are using JDK1.8 or above if you find this error.
+
+### App crashes without any error
+
+Please report if you've encountered this problem. However, most of cases are due to memory issue. Most of ATE algorithm (typically like Chisquare, CValue and ATTF) consume lots of memory. Depending on the corpus size you need to analyse, you many always need to allocate more memory for your task. Please find a recommended setting from our LREC paper. Note that it depends on your local settings, JVM version, etc. For example, we've found that to process >10500 terms, Chisquare (in JATE2.0-beta.0 version) consumes more than 100GB memory as expected.
+
+There are also many options in JVM than you can turn. The following script provides an example:
+
+```
+#!/bin/sh
+
+# http://www.jvmhost.com/articles/what-is-java-lang-outofmemoryerror-gc-overhead-limit-exceeded
+# http://www.oracle.com/technetwork/tutorials/tutorials-1876574.html
+
+rm -rf jate/testdata/solr-testbed-chisquare/ngramCore/data
+nohup <jdk1.8.x_DIR>/bin/java -Xms1024m -Xmx106000m -XX:-UseGCOverheadLimit -XX:+UseG1GC -XX:MaxGCPauseMillis=200 -XX:ConcGCThreads=100 -cp jate-2.0.2.jar uk.ac.shef.dcs.jate.app.AppChiSquare -pf.mttf 2 -prop jate.properties -corpusDir my-corpus/txt -o my_corpus_chisquare_terms_ngram1-5_mttf2.json jate/testdata/solr-testbed-chisquare ngramCore > my_corpus_chisquare.log &
+
+```
