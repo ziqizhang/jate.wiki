@@ -205,22 +205,7 @@ $ curl -X POST http://localhost:8983/solr/jateCore/termRecogniser
 
 ## Live demo of JATE2.0 for knowledge retrieval
 
-A live demo is up and running during the [LREC 2016 conference] (between 23rd May and 29th May).
-
-### Demo page for knowledge retrieval
-
-```
-http://oakanalysis.shef.ac.uk:8090/JATE2-Web-Demo
-```
-
-### Demo setting of Apache Solr
-
-You may look into JATE2.0 setting in Apache Solr server, e.g., by 'Schema Browser'. You can also try out how content will be extracted into candidate terms with 'jate_cterms' by 'Analysis' tool.
-```
-http://oakanalysis.shef.ac.uk:8983/solr/#/jateCore
-```
-
-Please refer to more details in [jateSolrPluginDemo].
+For the live demo in LREC 2016 conference, Please refer to more details in [jateSolrPluginDemo].
 
 <reference>
    [Tika plugin]: <https://cwiki.apache.org/confluence/display/solr/Uploading+Data+with+Solr+Cell+using+Apache+Tika>
