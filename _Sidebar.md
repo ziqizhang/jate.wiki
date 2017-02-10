@@ -12,4 +12,5 @@
  * [Term candidate extraction](Extending-term-candidate-extraction)
  * [Term candidate scoring](Extending-term-candidate-scoring)
 * [Examples and benchmarking](Examples-and-benchmarking)
+ * [Evaluation and Dataset](Evaluation-and-Dataset)
 * [Troubleshooting](Troubleshooting)
