@@ -27,6 +27,6 @@ Stopwords filtering can help to remove non-informative words and reduce vocabula
 
 ### Contrastive corpus
 
-Contrastive corpus can be used for the contrastive analysis to study and measure the domains-specificity of term candidates. A typical ATE algorithm is weirdness. We are using BNC corpus as a generic corpus for contrastive scoring and ranking. You can provide your own corpus by optional runtime parameter(-r). A alternative BNC corpus for contrastive ATE algorithms is compiled by Adam Kilgarriff, available via https://www.kilgarriff.co.uk/bnc-readme.html
+Contrastive corpus can be used for the contrastive analysis to study and measure the domains-specificity of term candidates. A typical ATE algorithm is weirdness. We are using BNC corpus as a generic corpus for contrastive scoring and ranking. You can provide your own corpus by optional runtime parameter(-r), which is essentially a word frequency list. A alternative BNC corpus for contrastive ATE algorithms is compiled by Adam Kilgarriff, available via https://www.kilgarriff.co.uk/bnc-readme.html
 
 \<TO BE CONTINUED\>
