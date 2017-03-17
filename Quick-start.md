@@ -207,11 +207,12 @@ $ curl -X POST http://localhost:8983/solr/jateCore/termRecogniser
 
 For the live demo in LREC 2016 conference, Please refer to more details in [jateSolrPluginDemo].
 
+
 <reference>
-   [Tika plugin]: <https://cwiki.apache.org/confluence/display/solr/Uploading+Data+with+Solr+Cell+using+Apache+Tika>
-   [POST tool]: <https://cwiki.apache.org/confluence/display/solr/Post+Tool>
-   [Configuration_Changes_In_Solr]: 
-<https://wiki.apache.org/solr/CoreAdmin#Important_Note_About_Some_Configuration_Changes>
-   [Updating Parts of Documents]: <https://cwiki.apache.org/confluence/display/solr/Updating+Parts+of+Documents>
-   [jateSolrPluginDemo]: <http://jerrygaolondon.github.io/jateSolrPluginDemo>
-   [LREC 2016 conference]: <http://lrec2016.lrec-conf.org/en/>
+
+[Tika plugin]: <https://cwiki.apache.org/confluence/display/solr/Uploading+Data+with+Solr+Cell+using+Apache+Tika>
+[POST tool]: <https://cwiki.apache.org/confluence/display/solr/Post+Tool>
+[Configuration_Changes_In_Solr]: <https://wiki.apache.org/solr/CoreAdmin#Important_Note_About_Some_Configuration_Changes>
+[Updating Parts of Documents]: <https://cwiki.apache.org/confluence/display/solr/Updating+Parts+of+Documents>
+[jateSolrPluginDemo]: <http://jerrygaolondon.github.io/jateSolrPluginDemo>
+[LREC 2016 conference]: <http://lrec2016.lrec-conf.org/en/>
