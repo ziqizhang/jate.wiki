@@ -58,6 +58,7 @@ JATE2.0 can be used as concept extraction tool to support the creation of a doma
 
 
 <Reference:>
+
 [Index-time boosts]: <https://wiki.apache.org/solr/SolrRelevancyFAQ>
 [Automatic Terminology Extraction]: <https://en.wikipedia.org/wiki/Terminology_extraction>
 
