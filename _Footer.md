@@ -1,1 +1,1 @@
-@copyright Ziqi Zhang & Jie Gao
+Ziqi Zhang & Jie Gao
