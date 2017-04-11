@@ -1,6 +1,6 @@
 ## GENIA Corpus
 
-[GENIA Corpus](http://www.nactem.ac.uk/meta-knowledge/download.php) is a popular corpus that has been used to evaluate various ATE algorithm for the last decade. In JATE2, instead of using the annotation file "GENIAcorpus302.xml", the 'concept.txt' containing a breakdown list of GENIA concepts are used as the "Gold Standard" (GS) list. However, various issues need to be taken into consideration for the term matching (as below).
+[GENIA Corpus](http://www.nactem.ac.uk/meta-knowledge/download.php) is a popular corpus that has been used to evaluate various ATE algorithm for the last decade. In JATE2, instead of using the annotation file "GENIAcorpus302.xml", the 'concept.txt' containing a breakdown list of GENIA concepts and relations (more like ontology) are used as the "Gold Standard" (GS) list. However, various issues need to be taken into consideration for the term matching (as below).
 
 * To match the gs terms, the term should be stemmed,e.g., LPS-stimulated CMV transfected cell (surface form was "LPS-stimulated CMV transfected cells")
 
