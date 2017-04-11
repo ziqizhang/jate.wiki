@@ -213,11 +213,11 @@ If you intent to reproduce the result, you can simply checkout the project and r
 
 ### GENIA
 
-GENIA corpus is configured as unit test in GENIA. To reproduce the result, simply running ```mvn clean install``` will output the benchmark result of all the available algorithms.
+GENIA corpus is configured as unit test in GENIA. To reproduce the PoS result, simply running ```mvn clean install``` will output the benchmark result of all the available algorithms.
 
 ### ACL RD-TEC (1.0)
 
-To reproduce the result of ACL RD-TEC (1.0), You can run the following example shell script with maven:
+To reproduce the PoS result of ACL RD-TEC (1.0), You can run the following example shell script with maven:
 
 ```
 #!/bin/bash
