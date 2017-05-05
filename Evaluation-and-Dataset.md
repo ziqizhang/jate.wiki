@@ -24,7 +24,7 @@
 
 * Abbreviation are not stemmed directly (e.g., 'VSMCs')
 
-  In this case, SnowballStemmer will not be able to remove 's' for the 'VSMCs', while only "VSMC" is listed in reference list. This cause the mismatching when computing recall. PorterStemmer seems working well for this situation.
+  In this case, SnowballStemmer will not be able to remove 's' for the 'VSMCs', while only "VSMC" is listed in reference list. This cause the mismatching when computing recall. PorterStemmer seems working well for this situation, although it may cause overstemming in other cases.
 
 * Infrequency term Few of GENIA terms only appear once, e.g., "TPA response elements", "TPA responsiveness".
 
