@@ -14,6 +14,8 @@
 
    The stemming also needs to apply to all the term units. For example, the surface form of "il 2 treated cell il 7 treated cel" is "IL-2</cons>-treated cells" in xml file and "IL-2-treated cells" in "GENIAcorpus302.xml.txt-all_in_one.txt". The surface form of term"amino acids 1-421" is normalised into "amino acid 1-421" in "concept.txt" along with many terms starting with "amino acids". Stemming should also take considerations of different surface forms, such like "monocytes/macrophages", "highly purified monocytes/macrophages", which is not normally segmented by word tokeniser and the term units won't be able to normalised. This will cause mismatching with gold standards.
 
+Our experiment shows that applying lemmatization can produce better results for both ATR and evaluation.
+
 * Punctuation need to be removed
  
   e.g., "signal transduction event\" does not appear in the raw corpus.
