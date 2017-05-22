@@ -25,6 +25,7 @@ Maven setup of JATE2.0 is as following, if you are using JATE as a library:
     <version>2.0-beta.1</version>
 </dependency>
 ```
+See more details in [Using-JATE](https://github.com/ziqizhang/jate/wiki/Using-JATE)
 
 ## Step 5 - Set-up and configuration of Solr Core
 
