@@ -131,4 +131,19 @@ JATE can be used as a library for term extraction. Note that it relies on Solr t
         </dependency>
 
     </dependencies>
+
+    <resources>
+            <!-- include  your log configuration file -->
+            <resource>
+                <directory>src/main/java</directory>
+                <includes>
+                    <include>**/*.properties</include>
+                </includes>
+            </resource>
+        </resources>
+       
+    </build>
+
+  ...
+
 ```
