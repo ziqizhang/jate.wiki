@@ -16,48 +16,48 @@ JATE can be used as a library for term extraction. Note that it relies on Solr t
 </properties>
 
 <dependencies>
-<dependency>
-            <groupId>uk.ac.shef.dcs</groupId>
-            <artifactId>jate</artifactId>
-            <version>2.0-beta.6</version>
-            <scope>system</scope>
-            <systemPath>${basedir}/lib/jate-2.0-beta.6.jar</systemPath>
-        </dependency>
-        <dependency>
-            <groupId>org.apache.solr</groupId>
-            <artifactId>solr-core</artifactId>
-            <version>${solr.version}</version>
-        </dependency>
-        <dependency>
-            <groupId>org.apache.tika</groupId>
-            <artifactId>tika-parsers</artifactId>
-            <version>${tika.version}</version>
-        </dependency>
+      <dependency>
+         <groupId>uk.ac.shef.dcs</groupId>
+         <artifactId>jate</artifactId>
+         <version>2.0-beta.6</version>
+         <scope>system</scope>
+         <systemPath>${basedir}/lib/jate-2.0-beta.6.jar</systemPath>
+      </dependency>
+      <dependency>
+         <groupId>org.apache.solr</groupId>
+         <artifactId>solr-core</artifactId>
+         <version>${solr.version}</version>
+      </dependency>
+      <dependency>
+         <groupId>org.apache.tika</groupId>
+         <artifactId>tika-parsers</artifactId>
+         <version>${tika.version}</version>
+      </dependency>
 
-        <dependency>
-            <groupId>edu.drexel</groupId>
-            <artifactId>dragontool</artifactId>
-            <version>${dragontool.version}</version>
-        </dependency>
+      <dependency>
+         <groupId>edu.drexel</groupId>
+         <artifactId>dragontool</artifactId>
+         <version>${dragontool.version}</version>
+      </dependency>
 
-        <dependency>
-            <groupId>org.apache.solr</groupId>
-            <artifactId>solr-core</artifactId>
-            <version>${solr.version}</version>
-            <exclusions>
-                <exclusion>
-                    <groupId>org.slf4j</groupId>
-                    <artifactId>slf4j-log4j12</artifactId>
-                </exclusion>
-                <exclusion>
-                    <groupId>log4j</groupId>
-                    <artifactId>log4j</artifactId>
-                </exclusion>
-                <exclusion>
-                    <groupId>org.slf4j</groupId>
-                    <artifactId>slf4j-jdk14</artifactId>
-                </exclusion>
-            </exclusions>
+      <dependency>
+        <groupId>org.apache.solr</groupId>
+        <artifactId>solr-core</artifactId>
+        <version>${solr.version}</version>
+        <exclusions>
+            <exclusion>
+               <groupId>org.slf4j</groupId>
+               <artifactId>slf4j-log4j12</artifactId>
+            </exclusion>
+            <exclusion>
+               <groupId>log4j</groupId>
+               <artifactId>log4j</artifactId>
+            </exclusion>
+            <exclusion>
+               <groupId>org.slf4j</groupId>
+               <artifactId>slf4j-jdk14</artifactId>
+            </exclusion>
+          </exclusions>
         </dependency>
 
         <!-- Needed for embeded solr -->
