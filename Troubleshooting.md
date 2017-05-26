@@ -60,3 +60,25 @@ rm -rf jate/testdata/solr-testbed-chisquare/ngramCore/data
 nohup <jdk1.8.x_DIR>/bin/java -Xms1024m -Xmx106000m -XX:-UseGCOverheadLimit -XX:+UseG1GC -XX:MaxGCPauseMillis=200 -XX:ConcGCThreads=100 -cp jate-2.0.2.jar uk.ac.shef.dcs.jate.app.AppChiSquare -pf.mttf 2 -prop jate.properties -corpusDir my-corpus/txt -o my_corpus_chisquare_terms_ngram1-5_mttf2.json jate/testdata/solr-testbed-chisquare ngramCore > my_corpus_chisquare.log &
 
 ```
+
+### solr.allow.unsafe.resourceloading=true is required to load JATE cores 
+
+Solution: add a line to 'solr.cmd' for Windows or 'solr' for Linux
+
+'solr.cmd':
+
+```
+...
+REM Used to report errors before exiting the script
+set SCRIPT_ERROR=
+set NO_USER_PROMPT=0
+
+set SOLR_OPTS=%SOLR_OPTS% -Dsolr.allow.unsafe.resourceloading=true
+
+REM Allow user to import vars from an include file
+REM vars set in the include file can be overridden with
+REM command line args
+IF "%SOLR_INCLUDE%"=="" set "SOLR_INCLUDE=%SOLR_TIP%\bin\solr.in.cmd"
+IF EXIST "%SOLR_INCLUDE%" CALL "%SOLR_INCLUDE%"
+...
+```
