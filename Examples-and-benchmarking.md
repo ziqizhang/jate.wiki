@@ -30,6 +30,8 @@ As a result, the association-based analysis can be a useful text processing base
 ## Use case 4: Use JATE2.0 for enterprise terminology management
  JATE2.0 can be used simply as a terminology extraction tool to generate your domain-specific terminologies. You can further maintain your corporate glossary list from your legacy corpus or existing content management system.
 
+The program may be used on a monthly or yearly basis. New terms can be collected and enrich existing term/glossary resource.  Combining with Solr web UI, terms can be viewed with concordances and linked to the text, which will be greatly helpful for terminologists.  
+
 ## Use case 5: Use JATE2.0 ATE algorithms as scoring metrics to boost query
 **[Index-time boosts]** can increase score for specific documents that match a query. JATE2.0 supports **index-time boosts** by using various ATE weighted scores as boost value for finalised candidate terms. This is supported in plugin mode. To enable the boosting, you need to set both ```indexTerm``` and ```boosting``` to true in request handler. For more configuration details, please refer to the plugin mode in [Quick Start](https://github.com/ziqizhang/jate/wiki/Quick-start).
  
