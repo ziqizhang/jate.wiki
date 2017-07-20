@@ -7,3 +7,5 @@
    Nguyen, M., Ho, T., & Do, P. (2013, November). Social networks analysis based on topic modeling. In Computing and Communication Technologies, Research, Innovation, and Vision for the Future (RIVF), 2013 IEEE RIVF International Conference on (pp. 119-122). IEEE.
 
    Lucanský, M., & Simko, M. (2013, January). Improving Relevance of Keyword Extraction from the Web Utilizing Visual Style Information. In SOFSEM (pp. 445-456).
+
+   Maldonado, A., & Lewis, D. Self-tuning ongoing terminology extraction retrained on terminology validation decisions. TERM BASES AND LINGUISTIC LINKED OPEN DATA, 91.
