@@ -15,3 +15,4 @@ Click a link below or on the sidebar:
  * [Term candidate scoring](Extending-term-candidate-scoring): how to implement new scoring and ranking algorithms
 * [Examples and benchmarking](Examples-and-benchmarking): working examples and benchmarking, based on those reported in the paper
 * [Troubleshooting](Troubleshooting): if you have troubles getting JATE to work, read this section before creating an issue.
+* [Other-useful-links,-reviews,-citations]Other-useful-links,-reviews,-citations
