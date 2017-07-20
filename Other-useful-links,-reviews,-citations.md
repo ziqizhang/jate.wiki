@@ -19,3 +19,5 @@
    Chen, J., Jagannatha, A. N., Jarad, S. J., & Yu, H. (2016). Ranking medical jargon in electronic health record notes by adapted distant supervision. arXiv preprint arXiv:1611.04491.
 
    Temnikova, I. P., Varga, A., & Biyikli, D. (2014). Building a Crisis Management Term Resource for Social Media: The Case of Floods and Protests. In LREC (pp. 740-747).
+
+   Marín, M. J. Measuring precision in legal term mining: a corpus-based validation of single and multi-word term recognition methods.
