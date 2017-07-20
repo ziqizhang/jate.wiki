@@ -3,3 +3,5 @@
    Costa, H., Zaretskaya, A., Pastor, G. C., & Seghiri, M. (2016). Nine terminology extraction tools–Are they useful for translators?. Multilingual, April/May.
 
    Astrakhantsev, N. (2016). ATR4S: Toolkit with State-of-the-art Automatic Terms Recognition Methods in Scala. arXiv preprint arXiv:1611.07804.
+
+   Nguyen, M., Ho, T., & Do, P. (2013, November). Social networks analysis based on topic modeling. In Computing and Communication Technologies, Research, Innovation, and Vision for the Future (RIVF), 2013 IEEE RIVF International Conference on (pp. 119-122). IEEE.
