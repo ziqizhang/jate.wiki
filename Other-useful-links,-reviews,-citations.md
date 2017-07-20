@@ -15,3 +15,5 @@
    Escartin, C. P., Torres, L. S., UoW, C. O., UMA, A. Z., & Pal, S. (2016). D6. 5: Final User Evaluation. Avail: http://expert-itn.eu/sites/default/files/outputs/expert_d6.5_20160830_final_user_evaluation.pdf (accessed on July, 2017)
 
    Arora, C., Sabetzadeh, M., Briand, L., & Zimmer, F. (2014, September). Improving requirements glossary construction via clustering: approach and industrial case studies. In Proceedings of the 8th ACM/IEEE International Symposium on Empirical Software Engineering and Measurement (p. 18). ACM.
+   
+   Chen, J., Jagannatha, A. N., Jarad, S. J., & Yu, H. (2016). Ranking medical jargon in electronic health record notes by adapted distant supervision. arXiv preprint arXiv:1611.04491.
