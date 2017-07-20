@@ -9,3 +9,5 @@
    Lucanský, M., & Simko, M. (2013, January). Improving Relevance of Keyword Extraction from the Web Utilizing Visual Style Information. In SOFSEM (pp. 445-456).
 
    Maldonado, A., & Lewis, D. Self-tuning ongoing terminology extraction retrained on terminology validation decisions. TERM BASES AND LINGUISTIC LINKED OPEN DATA, 91.
+
+   Arora, C., Sabetzadeh, M., Briand, L., & Zimmer, F. (2016). Automated Extraction and Clustering of Requirements Glossary Terms. IEEE Transactions on Software Engineering.
