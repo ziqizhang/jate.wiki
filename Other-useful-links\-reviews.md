@@ -1,4 +1,4 @@
-Feel free to send us a link to your project or research paper related to JATE (either 1.0 or 2.0) that you think will be useful or interesting for the others.
+**Feel free to send us a link to your project or research paper related to JATE (either 1.0 or 2.0) that you think will be useful or interesting for the others.**
 
    Costa, H., Zaretskaya, A., Pastor, G. C., & Seghiri, M. (2016). Nine terminology extraction tools–Are they useful for translators?. Multilingual, April/May.
 
