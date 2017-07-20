@@ -20,4 +20,4 @@
 
    Temnikova, I. P., Varga, A., & Biyikli, D. (2014). Building a Crisis Management Term Resource for Social Media: The Case of Floods and Protests. In LREC (pp. 740-747).
 
-   Marín, M. J. Measuring precision in legal term mining: a corpus-based validation of single and multi-word term recognition methods. Avail: http://www.academia.edu/download/38338336/MARIN_MEASURING_PRECISION_IN_LTM-AN.pdf (accessed on July, 2017)
+   Marín, M. J. Measuring precision in legal term mining: a corpus-based validation of single and multi-word term recognition methods. Avail: https://www.academia.edu/14515879/Measuring_precision_in_legal_term_mining_a_corpus-based_validation_of_single_and_multi-word_term_recognition_methods (accessed on July, 2017)
