@@ -17,3 +17,5 @@
    Arora, C., Sabetzadeh, M., Briand, L., & Zimmer, F. (2014, September). Improving requirements glossary construction via clustering: approach and industrial case studies. In Proceedings of the 8th ACM/IEEE International Symposium on Empirical Software Engineering and Measurement (p. 18). ACM.
    
    Chen, J., Jagannatha, A. N., Jarad, S. J., & Yu, H. (2016). Ranking medical jargon in electronic health record notes by adapted distant supervision. arXiv preprint arXiv:1611.04491.
+
+   Temnikova, I. P., Varga, A., & Biyikli, D. (2014). Building a Crisis Management Term Resource for Social Media: The Case of Floods and Protests. In LREC (pp. 740-747).
