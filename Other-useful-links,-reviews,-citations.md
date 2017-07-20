@@ -11,3 +11,5 @@
    Maldonado, A., & Lewis, D. Self-tuning ongoing terminology extraction retrained on terminology validation decisions. TERM BASES AND LINGUISTIC LINKED OPEN DATA, 91.
 
    Arora, C., Sabetzadeh, M., Briand, L., & Zimmer, F. (2016). Automated Extraction and Clustering of Requirements Glossary Terms. IEEE Transactions on Software Engineering.
+
+   Escartin, C. P., Torres, L. S., UoW, C. O., UMA, A. Z., & Pal, S. (2016). D6. 5: Final User Evaluation. Avail: http://expert-itn.eu/sites/default/files/outputs/expert_d6.5_20160830_final_user_evaluation.pdf (accessed on July, 2017)
