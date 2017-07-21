@@ -97,6 +97,27 @@
 
   For example, "human T cell leukemia virus type I-transformed human T cell line" is a 11 grams term. "human T-cell leukemia virus type 1 (HTLV-1) transcriptional trans-activator" and "human T cell leukemia virus type I (HTLV-I) trans-activator (tax1) antigen" are 15-grams terms.
   
+## Chinese Corpus
 
+JATE2 can be applied to multiple languages with language-specific settings. For contrastive measures for domain-specificity (e.g.Weirdness), you can use Chinese generic reference corpus to replace the default BNC corpus (essentially a frequency distribution of tokens). We list two options as follows:
+
+* Mandarin Chinese News Text
+
+This reference corpus is available via Linguistic Data Consortium with cost of $500 for non-member, accessible via https://catalog.ldc.upenn.edu/LDC95T13. The corpus consists of the texts of several news papers from Renmin Ribao (People's Daily), China Radio International and Xinhua newswire service.
+
+size: 250 million GB-encoded text characters.
+
+* The Lancaster Corpus of Mandarin Chinese
+
+Available via University of Oxford Text Archive (http://ota.ox.ac.uk/desc/2474)
+
+size: 30 files : ca. 42.8 MB
+
+* A collection of Chinese corpora and frequency lists for Leeds
+
+The collection of three corpus is compiled by Serge Sharoff and Richard Xiao. The frequency list can be directly used in JATE2, avail via http://corpus.leeds.ac.uk/query-zh.html
+   * Chinese Internet Corpus, 280 million words (tokens).
+   * The Lancaster Corpus of Mandarin Chinese,
+   * Chinese Business Corpus, 30 million words (tokens).
 
 TO\_BE\_CONTINUED
