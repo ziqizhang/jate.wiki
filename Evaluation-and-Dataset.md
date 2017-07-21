@@ -116,8 +116,12 @@ size: 30 files : ca. 42.8 MB
 * A collection of Chinese corpora and frequency lists for Leeds
 
 The collection of three corpus is compiled by Serge Sharoff and Richard Xiao. The frequency list can be directly used in JATE2, avail via http://corpus.leeds.ac.uk/query-zh.html
-   * Chinese Internet Corpus, 280 million words (tokens).
-   * The Lancaster Corpus of Mandarin Chinese,
-   * Chinese Business Corpus, 30 million words (tokens).
+
+1. Chinese Internet Corpus, 280 million words (tokens).
+
+2. The Lancaster Corpus of Mandarin Chinese,
+
+3. Chinese Business Corpus, 30 million words (tokens).
+
 
 TO\_BE\_CONTINUED
