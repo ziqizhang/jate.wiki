@@ -123,5 +123,6 @@ The collection of three corpus is compiled by Serge Sharoff and Richard Xiao. Th
 
 3. Chinese Business Corpus, 30 million words (tokens).
 
+For more multilingual reference corpus, you can find them from http://corpus.leeds.ac.uk/list.html.
 
 TO\_BE\_CONTINUED
