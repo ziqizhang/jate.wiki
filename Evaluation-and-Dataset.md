@@ -99,7 +99,7 @@
   
 ## Chinese Reference Corpus
 
-JATE2 can be applied to multiple languages with language-specific settings. For contrastive measures for domain-specificity (e.g.Weirdness), you can use Chinese generic reference corpus to replace the default [BNC corpus](http://www.kilgarriff.co.uk/bnc-readme.html) (essentially a frequency distribution of tokens). We list two options as follows:
+JATE2 can be applied to multiple languages with language-specific settings. For contrastive measures for domain-specificity (e.g.Weirdness), you can use Chinese generic reference corpus to replace the default [BNC corpus](http://www.kilgarriff.co.uk/bnc-readme.html) compiled by Adam Kilgarriff (essentially a frequency distribution of tokens). We list two options as follows:
 
 * Mandarin Chinese News Text
 
