@@ -97,7 +97,7 @@
 
   For example, "human T cell leukemia virus type I-transformed human T cell line" is a 11 grams term. "human T-cell leukemia virus type 1 (HTLV-1) transcriptional trans-activator" and "human T cell leukemia virus type I (HTLV-I) trans-activator (tax1) antigen" are 15-grams terms.
   
-## Chinese Reference Corpus
+## Chinese/Multilingual Reference Corpus
 
 JATE2 can be applied to multiple languages with language-specific settings. For contrastive measures for domain-specificity (e.g.Weirdness), you can use Chinese generic reference corpus to replace the default [BNC corpus](http://www.kilgarriff.co.uk/bnc-readme.html) compiled by Adam Kilgarriff (essentially a frequency distribution of tokens). We list two options as follows:
 
@@ -124,5 +124,13 @@ The collection of three corpus is compiled by Serge Sharoff and Richard Xiao. Th
 3. Chinese Business Corpus, 30 million words (tokens).
 
 For more multilingual reference corpus, you can find them from http://corpus.leeds.ac.uk/list.html.
+
+## Biomedical corpus for abbreviation and acronym detection
+
+Medstract text collection is one of most popular corpus used for bench-marking acronyms detection and extraction.
+
+More resources can be downloaded via http://bioc.sourceforge.net/BioCresources.html
+
+Wren, J. D., Chang, J. T., Pustejovsky, J., Adar, E., Garner, H. R., & Altman, R. B. (2005). Biomedical term mapping databases. Nucleic acids research, 33(suppl_1), D289-D293. Access via https://www.ncbi.nlm.nih.gov/pubmed/15608198
 
 TO\_BE\_CONTINUED
