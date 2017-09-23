@@ -1,3 +1,4 @@
+## What is candidate term ?
 Some presupposition must be set up to identify multi-word terms. Even though there is no standard definition for all the domains, a commonly accepted assumption [HuiZhong 1986] can be considered:
 
 1. "Multi-word terms are mainly nominals";
@@ -9,10 +10,14 @@ Some presupposition must be set up to identify multi-word terms. Even though the
 7. "S-endings should be removed for the purpose of frequency counting";
 
 
-How to configure JATE with Apache Solr
+## How to configure JATE with Apache Solr
+
 - input reader
+
 - term candidate extraction, and pre-filters
 
 \<TO_BE_CONTINUED\>
+
+## Reference 
 
 [HuiZhong 1986] Y. Huizhong, “A New Technique for Identifying Scientific / Technical Terms and Describing Science Texts,” 1986.
