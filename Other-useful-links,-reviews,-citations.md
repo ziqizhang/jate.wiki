@@ -1,5 +1,7 @@
 **Feel free to send us a link to your project or research paper related to JATE (either 1.0 or 2.0) that you think will be useful or interesting for the others.**
 
+   Zhang, Z., Gao, J., & Ciravegna, F. (2018). SemRe-Rank: Incorporating Semantic Relatedness to Improve Automatic Term Extraction Using Personalized PageRank. ACM Transactions on Knowledge Discovery from Data (TKDD). Access via https://arxiv.org/abs/1711.03373
+
    Yuan, Y., Gao, J., & Zhang, Y. (2017, October). Supervised Learning for Robust Term Extraction. In The proceedings of 2017 International Conference on Asian Language Processing (IALP). IEEE.
 
    Costa, H., Zaretskaya, A., Pastor, G. C., & Seghiri, M. (2016). Nine terminology extraction tools–Are they useful for translators?. Multilingual, April/May.
