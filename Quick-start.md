@@ -1,6 +1,6 @@
-JATE2.0 is a modular, scalable, configurable and ready-to-use term extraction tool and development framework. It integrates with Apache Solr, and provides a number general-purpose plugins for text mining. Currently, JATE2.0 don't support multiple languages directly, but instead it provides a framework so that various language specific plugins can be developed and configured for different languages and circumstances.
+JATE2.0 is a modular, scalable, configurable and ready-to-use term extraction tool and development framework. It integrates with Apache Solr, and provides a number general-purpose plugins for text mining. Currently, JATE2.0 doesn't support multiple languages directly. Instead, it provides a framework so that various language specific plugins can be developed and configured.
 
-This page explains several examples to get you started as quick as possible. Two youtube videos ([Embedded Mode Demo](https://www.youtube.com/watch?v=MIKG2x7jZSs) and [Plugin Mode Demo](https://youtu.be/534GE57FpC8)) are also available to help you quickly go through the quick start.
+This page explains several examples to get you started as quick as possible. Two youtube videos ([Embedded Mode Demo](https://www.youtube.com/watch?v=MIKG2x7jZSs) and [Plugin Mode Demo](https://youtu.be/534GE57FpC8)) are also available to help you quickly go through this tutorial.
 
 ## Step 1 - Install JDK 1.8 or later
 
@@ -8,13 +8,13 @@ JATE2.0 is based on JDK 1.8. Please download & install JAVA [1.8 or later](http:
 
 ## Step 2 - Install Apache Solr (Optional)
 
-JATE2.0 is based on Apache [Solr 6.6.0](http://archive.apache.org/dist/lucene/solr/6.6.0/). Please download & install . This is optional if you don't need to run JATE within your external Solr server (in the scenario of Plugin mode).
+JATE2.0 is based on Apache [Solr 6.6.0](http://archive.apache.org/dist/lucene/solr/6.6.0/). Please download & install . This is optional if you don't need to run JATE within your external Solr server (as in the Plugin mode).
 
 ## Step 3 - Get JATE
 Next, you need to download latest release of JATE2.0 via [Nexus Repository](https://oss.sonatype.org/content/groups/public/uk/ac/shef/dcs/jate/) or [Git](https://github.com/ziqizhang/jate/releases).
 
 ## Step 4 - Setup libraries (Optional)
-JATE uses Maven to manage its libraries. If you are using JATE as a library in your project, the only one library that is not available in the Maven central repository is Dragontools. For this, either manually configure it in your IDE, or run mvn install to install it in your local maven repository properly.
+JATE uses Maven to manage its libraries. If you are using JATE as a library in your project, **the only one library that is not available in the Maven central repository is Dragontools**. For this, either manually configure it in your IDE, or run `mvn install` to install it in your local maven repository properly.
 
 Maven setup of JATE2.0 is as following, if you are using JATE as a library:
 
@@ -29,7 +29,7 @@ See more details in [Using-JATE](https://github.com/ziqizhang/jate/wiki/Using-JA
 
 ## Step 5 - Set-up and configuration of Solr Core
 
-JATE2.0 requires to set up a Solr core's instance directory for indexing documents and storing term statistics. JATE2.0 [testbed](https://github.com/ziqizhang/jate/tree/master/testdata/solr-testbed) contains two examples of Solr Core configuration for two different corpora. Note: document unique id field is mandatory and the name MUST be named 'id'. 
+JATE2.0 requires a Solr core's instance directory for indexing documents and storing term statistics. JATE2.0 [testbed](https://github.com/ziqizhang/jate/tree/master/testdata/solr-testbed) contains several examples of Solr Core configuration for different corpora. Note: document unique id field is mandatory and the field name MUST be 'id'. 
 
 ## Step 6 - Configure jate.properties in your class path (Optional)
 
