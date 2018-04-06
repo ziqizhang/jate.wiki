@@ -1,6 +1,3 @@
-Overview of how JATE can be configured differently for different use cases.
-* Using JATE as a library
-
 JATE can be used as a library for term extraction. Note that it relies on Solr to index and store documents and metadata/features. Thus, you have to include Solr and related libraries as dependencies in your project. Example maven configuration of dependencies are as follows:
 
 ```
