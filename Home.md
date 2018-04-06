@@ -5,7 +5,7 @@ Click a link below or on the sidebar:
 * [JATE architecture](JATE-architecture): understanding the overall architecture of JATE and its relation with Apache Solr
 * [Using JATE](Using-JATE): overview of what you need to know to use JATE
   * [Input](Input): how to pass input to JATE
-  * [Term candidate extraction](Term-candidate-extraction): how to configure term candidate extraction
+  * [Term candidate extraction](Candidate-Term-Extraction): how to configure term candidate extraction
   * [Term candidate scoring](Term-candidate-scoring): (to do) how to score and rank term candidates
   * [Output](output): (to do) how to gather/understand output of JATE
 * [Extending JATE](Extending-JATE): (to do) for developers, here is what you need to understand to extend JATE
