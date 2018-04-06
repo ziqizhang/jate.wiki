@@ -208,28 +208,7 @@ $ curl -X POST http://localhost:8983/solr/jateCore/termRecogniser
 
 For the live demo in LREC 2016 conference, Please refer to more details in [jateSolrPluginDemo].
 
-## Reproduce the result ?
 
-If you intent to reproduce the result, you can simply checkout the project and run the test with the following script.
-
-### GENIA
-
-GENIA corpus is configured as unit test in GENIA. To reproduce the PoS result, simply running ```mvn clean install``` will output the benchmark result of all the available algorithms.
-
-### ACL RD-TEC (1.0)
-
-To reproduce the PoS result of ACL RD-TEC (1.0), You can run the following example shell script with maven:
-
-```
-#!/bin/bash
-
-export JAVA_HOME=<YOUR_JDK_DIRECTORY>/jdk1.8.0_101
-
-export MAVEN_OPTS="-Xms4096m -Xmx104000m"
-
-nohup <YOUR_MAVEN_HOME>/bin/mvn exec:java -Dexec.mainClass="uk.ac.shef.dcs.jate.app.AppATEACLRDTECTest" -Dexec.classpathScope="test" -f <YOUR_JATE_PROJECT_DIRECTORY>/pom.xml > acl_eval.log &
-
-```
 
 <reference>
 
