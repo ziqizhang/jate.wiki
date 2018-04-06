@@ -4,7 +4,6 @@ Click a link below or on the sidebar:
 * [Quick start](Quick-start): walk through the distributed examples to get your JATE up and running in a few minutes
 * [How JATE works (in a little more details)](JATE-architecture): understanding the overall architecture of JATE and its relation with Apache Solr
   * [Using JATE as a library](Using-JATE): how to include JATE as a library in your application
-  * [Input](Input): how to pass input to JATE
   * [Term candidate extraction](Candidate-Term-Extraction): how to configure term candidate extraction
   * [Term candidate scoring](Term-candidate-scoring): (to do) how to score and rank term candidates
   * [Output](output): (to do) how to gather/understand output of JATE
