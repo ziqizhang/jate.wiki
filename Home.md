@@ -2,7 +2,7 @@ Click a link below or on the sidebar:
 
 * [Home](home): this page
 * [Quick start](Quick-start): walk through the distributed examples to get your JATE up and running in a few minutes
-* [JATE architecture](JATE-architecture): understanding the overall architecture of JATE and its relation with Apache Solr
+* [How JATE works (in a little more details)](JATE-architecture): understanding the overall architecture of JATE and its relation with Apache Solr
 * [Using JATE](Using-JATE): overview of what you need to know to use JATE
   * [Input](Input): how to pass input to JATE
   * [Term candidate extraction](Candidate-Term-Extraction): how to configure term candidate extraction
