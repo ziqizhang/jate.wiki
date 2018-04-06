@@ -1,4 +1,4 @@
-JATE2 supports three types of term candidate extraction including Part-of-Speech (PoS) pattern based, Noun Phrase (NP) chunking based and N-gram based. The core idea of JATE2 is to integrate candidate extraction with Solr at index-time. To support the query of frequency info of all the terminology units (particularly for Multi-Word Terms) required by various statistical ranking algorithms, we need two fields. The first field is for indexing raw text into term candidates. The second field is for indexing raw text into n-grams with n-gram ranges covering all the term candidate lengths.
+JATE2 supports three types of term candidate extraction including Part-of-Speech (PoS) pattern based, Noun Phrase (NP) chunking based and N-gram based. The core idea of JATE2 is to integrate candidate extraction with Solr at index-time. To support the query of frequency information of all the terminology units (particularly for Multi-Word Terms) required by various statistical ranking algorithms, we need two fields. The first field is for indexing term candidates, the definition of which is always application dependent (e.g., noun phrase, PoS sequence patterns). The second field is for indexing n-grams, the range of which should cover all the term candidates.
 
 So, each type of setting of term candidate extraction needs two fields. The following gives default/demo setting for n-grams indexing field and the three types of candidate indexing field.
 
@@ -197,31 +197,3 @@ So, each type of setting of term candidate extraction needs two fields. The foll
     </analyzer>
 </fieldType>
 ```
-
-### Options of analysis chain setting in schema
-
-tokenisation:
-
-1. ```<tokenizer class="solr.StandardTokenizerFactory" />```
-2. ```<filter class="org.apache.lucene.analysis.jate.OpenNLPPOSTaggerFactory"    
-           posTaggerClass="uk.ac.shef.dcs.jate.nlp.opennlp.POSTaggerOpenNLP" posTaggerModel="en-pos-maxent.bin"/>```
-
-term stemming/Lemmatisation:
-
-1. ```<filter class="solr.EnglishMinimalStemFilterFactory"/>```
-2. ```<filter class="org.apache.lucene.analysis.jate.EnglishLemmatisationFilterFactory" lemmaResourceDir="lemmatiser"/>```
-
-term ngram generator:
-
-1. ```<filter class="org.apache.lucene.analysis.jate.ComplexShingleFilterFactory" minTokens="2" maxTokens="6"
-                        maxCharLength="40" minCharLength="2" removeLeadingStopWords="true"
-                        removeTrailingStopWords="true" removeLeadingSymbolicTokens="true"
-                        removeTrailingSymbolicTokens="true"
-                        stripAnySymbolChars="false"
-                        stripLeadingSymbolChars="true" stripTrailingSymbolChars="true"
-                        stopWords="stopwords.txt" stopWordsIgnoreCase="true"
-                        outputUnigrams="true" outputUnigramsIfNoShingles="false" tokenSeparator=" "/>```
-2. ```<filter class="solr.ShingleFilterFactory" minShingleSize="2" maxShingleSize="6"
-	      outputUnigrams="true" outputUnigramsIfNoShingles="false"   
-              tokenSeparator=" "/>```
-
