@@ -1,4 +1,4 @@
-**Feel free to send us a link to your project or research paper related to JATE (either 1.0 or 2.0) that you think will be useful or interesting for the others.**
+**Feel free to send us a link to your project or research paper related to JATE (either 1.x or 2.x) that you think will be useful or interesting for the others.**
 
    Zhang, Z., Gao, J., & Ciravegna, F. (2018). SemRe-Rank: Incorporating Semantic Relatedness to Improve Automatic Term Extraction Using Personalized PageRank. ACM Transactions on Knowledge Discovery from Data (TKDD). Access via https://arxiv.org/abs/1711.03373
 
