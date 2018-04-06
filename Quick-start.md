@@ -86,7 +86,7 @@ Run-time parameters options for the standalone application:
 | -o  | string  | File (path) to save output. Only JSON output is supported now. |
 
 ------------------
-## Step 8 Run JATE2.0 as a Solr plugin (Plugin mode)
+## <a name="plugin"> Step 8 Run JATE2.0 as a Solr plugin (Plugin mode)
 
 You can also run JATE2.0 as [SolrPlugins](http://wiki.apache.org/solr/SolrPlugins) in your own Solr server (only supported since Beta version). Recommended setting in an individual SolrCore is as follows:
 
