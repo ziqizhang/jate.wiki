@@ -1,8 +1,9 @@
-JATE2 supports three types of term candidate extraction including Part-of-Speech (PoS) pattern based, Noun Phrase (NP) chunking based and N-gram based. The core idea of JATE2 is to integrate candidate extraction with Solr at index-time. To support the query of frequency information of all the terminology units (particularly for Multi-Word Terms) required by various statistical ranking algorithms, we need two fields. The first field is for indexing term candidates, the definition of which is always application dependent (e.g., noun phrase, PoS sequence patterns). The second field is for indexing n-grams, the range of which should cover all the term candidates.
+JATE2 supports three types of term candidate extraction including Part-of-Speech (PoS) pattern based, Noun Phrase (NP) chunking based and N-gram based. The core idea of JATE2 is to integrate candidate extraction with Solr at index-time. To support the query of frequency information of all the terminology units (particularly for Multi-Word Terms) required by various statistical ranking algorithms, we need two fields. The first field `jate_ngraminfo` indexes all n-grams from the text corpus, also their offsets, positions, and other metadata required by various ATE methods. The second field `jate_cterm` indexes term candidates, the definition of which is always application dependent (e.g., noun phrase, PoS sequence patterns). These only save the terminology lexical units, whose statistical and metadata information must be looked up from the `jate_ngraminfo` field. Therefore, `jate_ngraminfo` is configured to ensure that the range of n-grams extracted will cover all those candidate terms from `jate_cterm`.
 
-So, each type of setting of term candidate extraction needs two fields. The following gives default/demo setting for n-grams indexing field and the three types of candidate indexing field.
+So, any ATE setting needs these two fields. The following examples show the default/demo settings for `jate_ngraminfo` and `jate_cterm` fields to support three types of candidate term extraction. 
 
-### N-gram indexing field
+# The jate_ngraminfo field
+
 ```
 <!-- Field to index text with n-gram tokens. These are used as a field to lookup information
           including frequency, offsets, etc. for candidate terms from the candidate term's field
@@ -56,6 +57,10 @@ So, each type of setting of term candidate extraction needs two fields. The foll
 
 
 ```
+# The jate_cterm field
+
+Three types of candidate term extraction can be supported.
+
 ### PoS based
 ```
 <!-- Field to index text with candidate terms. Must be indexed, and termVectors set to true-->
