@@ -60,7 +60,7 @@ The algorithms that can be run as standalone applications:
 | Algorithm |  APP_ALGORITHM |  
 |---|---|
 | TTF  | uk.ac.shef.dcs.jate.app.AppTTF  |
-| ATTF  | uk.ac.shef.dcs.jate.app.AppATTF.  |
+| ATTF  | uk.ac.shef.dcs.jate.app.AppATTF  |
 | TTF-IDF  | uk.ac.shef.dcs.jate.app.AppTFIDF  |
 | RIDF  | uk.ac.shef.dcs.jate.app.AppRIDF  |
 | CValue  | uk.ac.shef.dcs.jate.app.AppCValue  |
@@ -69,6 +69,8 @@ The algorithms that can be run as standalone applications:
 | Weirdness  | uk.ac.shef.dcs.jate.app.AppWeirdness |
 | GlossEx  | uk.ac.shef.dcs.jate.app.AppGlossEx  |
 | TermEx  | uk.ac.shef.dcs.jate.app.AppTermEx  |
+| Basic  | uk.ac.shef.dcs.jate.app.Basic  |
+| ComboBasic  | uk.ac.shef.dcs.jate.app.ComboBasic  |
 
 Run-time parameters options for the standalone application:
 
