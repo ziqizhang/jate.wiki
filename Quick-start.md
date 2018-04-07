@@ -22,7 +22,7 @@ Maven setup of JATE2.0 is as following, if you are using JATE as a library:
 <dependency>
     <groupId>uk.ac.shef.dcs</groupId>
     <artifactId>jate</artifactId>
-    <version>2.0-beta.9</version>
+    <version>2.0-beta.11</version>
 </dependency>
 ```
 See more details in [Using-JATE](https://github.com/ziqizhang/jate/wiki/Using-JATE)
