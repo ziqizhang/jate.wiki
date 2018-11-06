@@ -1,8 +1,16 @@
 **Feel free to send us a link to your project or research paper related to JATE (either 1.x or 2.x) that you think will be useful or interesting for the others.**
 
+Xu, S., Liu, J., Zhai, D., An, X., Wang, Z., & Pang, H. (2018). Overlapping thematic structures extraction with mixed-membership stochastic blockmodel. Scientometrics, 117(1), 61-84.
+
+Zhang, Z., Petrak, J., & Maynard, D. (2018). Adapted TextRank for Term Extraction: A Generic Method of Improving Automatic Term Extraction Algorithms. Procedia Computer Science, 137, 102-108.
+
+Yuan, Y., Gao, Y., Zhang, Y., & Sharoff, S. (2018). Cross-lingual Terminology Extraction for Translation Quality Estimation. In LREC.
+
    Zhang, Z., Gao, J., & Ciravegna, F. (2018). SemRe-Rank: Incorporating Semantic Relatedness to Improve Automatic Term Extraction Using Personalized PageRank. ACM Transactions on Knowledge Discovery from Data (TKDD). Access via https://arxiv.org/abs/1711.03373
 
    Yuan, Y., Gao, J., & Zhang, Y. (2017, October). Supervised Learning for Robust Term Extraction. In The proceedings of 2017 International Conference on Asian Language Processing (IALP). IEEE.
+
+Qiu, Y., Cheng, L., & Alghazzawi, D. (2017, July). Towards a semi-automatic method for building Chinese tax domain ontology. In 2017 13th International Conference on Natural Computation, Fuzzy Systems and Knowledge Discovery (ICNC-FSKD) (pp. 2530-2539). IEEE.
 
    Costa, H., Zaretskaya, A., Pastor, G. C., & Seghiri, M. (2016). Nine terminology extraction tools–Are they useful for translators?. Multilingual, April/May.
 
