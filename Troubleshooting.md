@@ -82,3 +82,7 @@ IF "%SOLR_INCLUDE%"=="" set "SOLR_INCLUDE=%SOLR_TIP%\bin\solr.in.cmd"
 IF EXIST "%SOLR_INCLUDE%" CALL "%SOLR_INCLUDE%"
 ...
 ```
+
+### no output of candidate terms when adapting to different language
+
+This happens particularly when you replace your PoS tagger with different tag bank. In this case, you have to change your candidate pattern file.
