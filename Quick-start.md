@@ -16,6 +16,8 @@ Next, you need to download latest release of JATE2.0 via [Nexus Repository](http
 ## Step 4 - Setup libraries (Optional)
 JATE uses Maven to manage its libraries. If you are using JATE as a library in your project, **the only one library that is not available in the Maven central repository is Dragontools**. For this, either manually configure it in your IDE, or run `mvn install` to install it in your local maven repository properly.
 
+Used version of dragontool from ```edu.drexel``` doesn't exist at maven central. Alternatively, the same version exists at ```de.julielab``` (credit to [@catap](https://github.com/catap)) if you would like to configure JATE as external library in your project.
+
 Maven setup of JATE2.0 is as following, if you are using JATE as a library:
 
 ```
